@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-display: "Cinzel", Georgia, serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #070709;
+    color: #f4f3ef;
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.text-gold-gradient {
+  color: transparent;
+  background: linear-gradient(120deg, #f3d673 0%, #d4af37 45%, #fff1bf 70%, #b88a24 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.text-gold-glow {
+  text-shadow:
+    0 0 22px rgba(212, 175, 55, 0.34),
+    0 0 48px rgba(163, 32, 41, 0.24);
+}
+
+.text-crimson-glow {
+  text-shadow:
+    0 0 18px rgba(200, 75, 82, 0.45),
+    0 0 36px rgba(163, 32, 41, 0.25);
+}
+
+@keyframes goldSheen {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gold-sheen {
+  background-size: 200% auto;
+  animation: goldSheen 7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  ::before,
+  ::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

@@ -1,0 +1,3915 @@
+{
+  "movies": [
+    {
+      "id": "ramayanam-1996",
+      "title": "Ramayanam",
+      "releaseYear": 1996,
+      "releaseDate": "1996 (Theatrical: April 11, 1997)",
+      "director": "Gunasekhar",
+      "genres": [
+        "Mythology",
+        "Drama"
+      ],
+      "categories": [
+        "Early Career",
+        "Drama"
+      ],
+      "language": "Telugu",
+      "roleType": "Child Artist",
+      "characterName": "Lord Rama",
+      "description": "Gunasekhar’s mythological epic featuring a young Jr. NTR in his acclaimed starring role as Lord Rama alongside a cast of over 3,000 child artists. The film won the National Film Award for Best Children’s Film.",
+      "cast": [
+        "Jr. NTR",
+        "Smitha Madhav",
+        "Swathi Kodali"
+      ],
+      "musicDirector": "Madhavapeddi Suresh",
+      "productionCompany": "M. S. Reddy",
+      "status": "Released",
+      "posterUrl": "/assets/posters/ramayanam.jpg",
+      "posterTheme": "gold",
+      "highlights": [
+        "Won the National Film Award for Best Children’s Film (1997)",
+        "Jr. NTR’s landmark starring child-artist role as Lord Rama"
+      ],
+      "songs": [],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Ramayanam%20(1996).mp4"
+    },
+    {
+      "id": "ninnu-choodalani-2001",
+      "title": "Ninnu Choodalani",
+      "releaseYear": 2001,
+      "releaseDate": "May 25, 2001",
+      "director": "V. R. Pratap",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "categories": [
+        "Early Career",
+        "Romance",
+        "Drama"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Venu",
+      "description": "Jr. NTR’s debut as an adult lead actor, portraying Venu, a young man navigating love and family values in a poignant romantic drama.",
+      "cast": [
+        "Jr. NTR",
+        "Raveena Rajput",
+        "K. Viswanath",
+        "Kaikala Satyanarayana"
+      ],
+      "musicDirector": "S. A. Rajkumar",
+      "productionCompany": "Usha Kiran Movies",
+      "status": "Released",
+      "posterUrl": "/assets/posters/ninnu-choodalani.jpg",
+      "posterTheme": "classic",
+      "highlights": [
+        "Lead actor debut at age 18"
+      ],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Ninnu%20Choodalani%20(2001).mkv",
+      "songs": [
+        {
+          "id": "audio-ninnu-choodalani-2001-campuslokaaletti-0",
+          "title": "Campuslo Kaaletti",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. A. Rajkumar",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ninnu%20Choodalani/Campuslo%20Kaaletti.mp3"
+        },
+        {
+          "id": "audio-ninnu-choodalani-2001-echotanenunna-1",
+          "title": "Echota Nenunna",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. A. Rajkumar",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ninnu%20Choodalani/Echota%20Nenunna.mp3"
+        },
+        {
+          "id": "audio-ninnu-choodalani-2001-emaindoemogani-2",
+          "title": "Emaindo Emogani",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. A. Rajkumar",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ninnu%20Choodalani/Emaindo%20Emogani.mp3"
+        },
+        {
+          "id": "audio-ninnu-choodalani-2001-ennallovechaka-3",
+          "title": "Ennallo Vechaka",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. A. Rajkumar",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ninnu%20Choodalani/Ennallo%20Vechaka.mp3"
+        },
+        {
+          "id": "audio-ninnu-choodalani-2001-muddabantipuvvammo-4",
+          "title": "Muddabanti Puvvammo",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. A. Rajkumar",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ninnu%20Choodalani/Muddabanti%20Puvvammo.mp3"
+        },
+        {
+          "id": "audio-ninnu-choodalani-2001-oopirochinabapubomma-5",
+          "title": "Oopirochina Bapu Bomma",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. A. Rajkumar",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ninnu%20Choodalani/Oopirochina%20Bapu%20Bomma.mp3"
+        }
+      ]
+    },
+    {
+      "id": "student-no-1-2001",
+      "title": "Student No: 1",
+      "releaseYear": 2001,
+      "releaseDate": "September 27, 2001",
+      "director": "S. S. Rajamouli",
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance"
+      ],
+      "categories": [
+        "Early Career",
+        "Action",
+        "Drama",
+        "Blockbusters"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Aditya",
+      "description": "The directorial debut of S. S. Rajamouli and Jr. NTR’s first major commercial breakthrough. He plays Aditya, a law student carrying a turbulent secret past while reforming a unruly college campus.",
+      "cast": [
+        "Jr. NTR",
+        "Gajala",
+        "Rajeev Kanakala",
+        "Bhanu Chander"
+      ],
+      "musicDirector": "M. M. Keeravani",
+      "productionCompany": "Swapna Cinema / K. Raghavendra Rao",
+      "status": "Released",
+      "boxOffice": "Verified Commercial Hit (2001)",
+      "posterUrl": "/assets/posters/student-no-1.jpg",
+      "posterTheme": "crimson",
+      "highlights": [
+        "First collaboration with director S. S. Rajamouli",
+        "Won CineMAA Award for Best Male Debut"
+      ],
+      "fullMovieUrl": "https://youtu.be/6t1beL3Z5xc?si=IipQaVGXDV00BlXO",
+      "songs": [
+        {
+          "id": "song-sn1-koochipudi",
+          "title": "Koochipudi Kaina",
+          "singer": "Udit Narayan, Sadhana Sargam",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=kDbVLmVdJko",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Student%20No%201/Koochipudi%20Kaina_.webm"
+        },
+        {
+          "id": "vsong-student-no-1-2001-yevetti",
+          "title": "Yevetti",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Student%20No%201/Yevetti_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Student%20No%201/Yevetti.mp3"
+        },
+        {
+          "id": "audio-student-no-1-2001-ekkadoputti-2",
+          "title": "Ekkado Putti",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Student%20No%201/Ekkado%20Putti.mp3"
+        },
+        {
+          "id": "audio-student-no-1-2001-kasthaninu-3",
+          "title": "Kastha Ninu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Student%20No%201/Kastha%20Ninu.mp3"
+        },
+        {
+          "id": "audio-student-no-1-2001-kuchipudi-4",
+          "title": "Kuchipudi",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Student%20No%201/Kuchipudi.mp3"
+        },
+        {
+          "id": "audio-student-no-1-2001-okarikiokarye-5",
+          "title": "Okariki Okarye",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Student%20No%201/Okariki%20Okarye.mp3"
+        },
+        {
+          "id": "audio-student-no-1-2001-paddanandi-6",
+          "title": "Paddanandi",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Student%20No%201/Paddanandi.mp3"
+        }
+      ],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Student%20No.1%20(2001).mp4"
+    },
+    {
+      "id": "subbu-2001",
+      "title": "Subbu",
+      "releaseYear": 2001,
+      "releaseDate": "December 20, 2001",
+      "director": "Rudraraju Suresh Varma",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Early Career",
+        "Action",
+        "Drama"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Balasubramanyam (Subbu)",
+      "description": "An action drama following Subbu, a spirited young man who steps in to defend his loved ones against ruthless local adversaries.",
+      "cast": [
+        "Jr. NTR",
+        "Sonali Joshi",
+        "Kota Srinivasa Rao",
+        "Brahmanandam"
+      ],
+      "musicDirector": "Mani Sharma",
+      "productionCompany": "R. S. Productions",
+      "status": "Released",
+      "posterUrl": "/assets/posters/subbu.jpg",
+      "posterTheme": "classic",
+      "fullMovieUrl": "https://youtu.be/87LYZGt4tyw?si=7diWZH2KE9wrhrcR",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Subbu%20(2001)%20.mp4",
+      "songs": [
+        {
+          "id": "audio-subbu-2001-harihara-0",
+          "title": "Hari Hara",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Subbu/Hari%20Hara.mp3"
+        },
+        {
+          "id": "audio-subbu-2001-jananijanmabhoomi-1",
+          "title": "Janani Janma Bhoomi",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Subbu/Janani%20Janma%20Bhoomi.mp3"
+        },
+        {
+          "id": "audio-subbu-2001-lovepasayyanu-2",
+          "title": "LOVE Pasayyanu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Subbu/LOVE%20Pasayyanu.mp3"
+        },
+        {
+          "id": "audio-subbu-2001-masthumasthu-3",
+          "title": "Masthu Masthu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Subbu/Masthu%20Masthu.mp3"
+        },
+        {
+          "id": "audio-subbu-2001-naakosame-4",
+          "title": "Naa Kosame",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Subbu/Naa%20Kosame.mp3"
+        },
+        {
+          "id": "audio-subbu-2001-vaivavaiva-5",
+          "title": "Vaiva Vaiva",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Subbu/Vaiva%20Vaiva.mp3"
+        }
+      ]
+    },
+    {
+      "id": "allari-ramudu-2002",
+      "title": "Allari Ramudu",
+      "releaseYear": 2002,
+      "releaseDate": "July 26, 2002",
+      "director": "B. Gopal",
+      "genres": [
+        "Action",
+        "Romance",
+        "Drama"
+      ],
+      "categories": [
+        "Early Career",
+        "Romance",
+        "Action"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Ramakrishna",
+      "description": "A family action entertainer directed by veteran filmmaker B. Gopal, blending comedy, romance, and emotional drama.",
+      "cast": [
+        "Jr. NTR",
+        "Aarthi Agarwal",
+        "Gajala",
+        "Nagendra Babu"
+      ],
+      "musicDirector": "Mani Sharma",
+      "productionCompany": "Padmalaya Studios",
+      "status": "Released",
+      "posterUrl": "/assets/posters/allari-ramudu.jpg",
+      "posterTheme": "gold",
+      "fullMovieUrl": "https://youtu.be/_29c-X9EDjc?si=gufqwvVOCy-_GFH1",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Allari%20Ramudu%20(2002).mkv",
+      "songs": [
+        {
+          "id": "vsong-allari-ramudu-2002-boddunuchoodayyo",
+          "title": "Boddunu Choodayyo",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Allari%20Ramudu/Boddunu%20Choodayyo.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Allari%20Ramudu/Boddunu%20Choodayyo.mp3"
+        },
+        {
+          "id": "vsong-allari-ramudu-2002-chaliyacheliya",
+          "title": "Chaliya Cheliya",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Allari%20Ramudu/Chaliya%20Cheliya.mp4"
+        },
+        {
+          "id": "vsong-allari-ramudu-2002-jadakujada",
+          "title": "Jadaku Jada",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Allari%20Ramudu/Jadaku%20Jada.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Allari%20Ramudu/Jadaku%20Jada.mp3"
+        },
+        {
+          "id": "vsong-allari-ramudu-2002-oppulakuppa",
+          "title": "Oppulakuppa",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Allari%20Ramudu/Oppulakuppa.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Allari%20Ramudu/Oppulakuppa.mp3"
+        },
+        {
+          "id": "vsong-allari-ramudu-2002-renduvelarenduvaraku",
+          "title": "Rendu Vela Rendu Varaku",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Allari%20Ramudu/Rendu%20Vela%20Rendu%20Varaku.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Allari%20Ramudu/Rendu%20Vela%20Rendu%20Varaku.mp3"
+        },
+        {
+          "id": "vsong-allari-ramudu-2002-rukhmini",
+          "title": "Rukhmini",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Allari%20Ramudu/Rukhmini.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Allari%20Ramudu/Rukhmini.mp3"
+        },
+        {
+          "id": "audio-allari-ramudu-2002-cheliyacheliya-6",
+          "title": "Cheliya Cheliya",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Allari%20Ramudu/Cheliya%20Cheliya.mp3"
+        }
+      ]
+    },
+    {
+      "id": "aadi-2002",
+      "title": "Aadi",
+      "releaseYear": 2002,
+      "releaseDate": "March 28, 2002",
+      "director": "V. V. Vinayak",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Early Career",
+        "Action",
+        "Drama",
+        "Blockbusters"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Aadi Kesava Reddy",
+      "description": "Directed by V. V. Vinayak, Aadi stars Jr. NTR as Aadi Kesava Reddy, a young man who confronts a powerful Rayalaseema faction leader to protect his family and reclaim his ancestral legacy.",
+      "cast": [
+        "Jr. NTR",
+        "Keerthi Chawla",
+        "Rajan P. Dev",
+        "Chalapathi Rao"
+      ],
+      "musicDirector": "Mani Sharma",
+      "productionCompany": "Sri Sai Deva Productions",
+      "status": "Released",
+      "boxOffice": "Verified Industry Blockbuster (2002)",
+      "posterUrl": "/assets/posters/aadi.jpg",
+      "posterTheme": "crimson",
+      "highlights": [
+        "Directorial debut of V. V. Vinayak",
+        "Earned Jr. NTR the Nandi Special Jury Award (2002)"
+      ],
+      "songs": [
+        {
+          "id": "vsong-aadi-2002-ayyoramaanjaneya",
+          "title": "Ayyo Rama Anjaneya",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Aadi/Ayyo%20Rama%20Anjaneya.mp4"
+        },
+        {
+          "id": "vsong-aadi-2002-chikichikiboom",
+          "title": "Chiki Chiki Boom",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Aadi/Chiki%20Chiki%20Boom_.webm"
+        },
+        {
+          "id": "vsong-aadi-2002-neenavvula",
+          "title": "Nee Navvula",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Aadi/Nee%20Navvula.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aadi/Nee%20Navvula.mp3"
+        },
+        {
+          "id": "vsong-aadi-2002-sunnunda",
+          "title": "Sunnunda",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Aadi/Sunnunda.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aadi/Sunnunda.mp3"
+        },
+        {
+          "id": "vsong-aadi-2002-tholipilupey",
+          "title": "Tholi Pilupey",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Aadi/Tholi%20Pilupey_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aadi/Toli%20Pilupey.mp3"
+        },
+        {
+          "id": "audio-aadi-2002-ayyorama-5",
+          "title": "Ayyo Rama",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aadi/Ayyo%20Rama.mp3"
+        },
+        {
+          "id": "audio-aadi-2002-chikichikibum-6",
+          "title": "Chiki Chiki Bum",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aadi/Chiki%20Chiki%20Bum.mp3"
+        },
+        {
+          "id": "audio-aadi-2002-pattuokatosari-7",
+          "title": "Pattu Okato Sari",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aadi/Pattu%20Okato%20Sari.mp3"
+        }
+      ],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Aadi%20(2002).mkv"
+    },
+    {
+      "id": "naaga-2003",
+      "title": "Naaga",
+      "releaseYear": 2003,
+      "releaseDate": "January 10, 2003",
+      "director": "D. Suresh Kumar",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Early Career",
+        "Action",
+        "Drama"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Nagaraju",
+      "description": "A political action drama centered on a courageous law student who takes on corrupt political leadership.",
+      "cast": [
+        "Jr. NTR",
+        "Sadha",
+        "Raghuvaran",
+        "Nasser"
+      ],
+      "musicDirector": "Vidyasagar",
+      "productionCompany": "AM Jothi Movies",
+      "status": "Released",
+      "posterUrl": "/assets/posters/naaga.jpg",
+      "posterTheme": "crimson",
+      "fullMovieUrl": "https://youtu.be/h7NLuCycwwo?si=6yuqoHwOgvqPwl-7",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Naaga%20(2003).mp4",
+      "songs": [
+        {
+          "id": "audio-naaga-2003-anakapallicenter-0",
+          "title": "Anakapalli Center",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Vidyasagar",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Naaga/Anakapalli%20Center.mp3"
+        },
+        {
+          "id": "audio-naaga-2003-enthachinnamuddu-1",
+          "title": "Entha Chinna Muddu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Vidyasagar",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Naaga/Entha%20Chinna%20Muddu.mp3"
+        },
+        {
+          "id": "audio-naaga-2003-mecarinamecarina-2",
+          "title": "Mecarina Mecarina",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Vidyasagar",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Naaga/Mecarina%20Mecarina.mp3"
+        },
+        {
+          "id": "audio-naaga-2003-meghamkarigenu-3",
+          "title": "Megham Karigenu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Vidyasagar",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Naaga/Megham%20Karigenu.mp3"
+        },
+        {
+          "id": "audio-naaga-2003-nayudorepilla-4",
+          "title": "Nayudore Pilla",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Vidyasagar",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Naaga/Nayudore%20Pilla.mp3"
+        },
+        {
+          "id": "audio-naaga-2003-okakontepillane-5",
+          "title": "Oka Konte Pillane",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Vidyasagar",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Naaga/Oka%20Konte%20Pillane.mp3"
+        }
+      ]
+    },
+    {
+      "id": "simhadri-2003",
+      "title": "Simhadri",
+      "releaseYear": 2003,
+      "releaseDate": "July 9, 2003",
+      "director": "S. S. Rajamouli",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Early Career",
+        "Action",
+        "Drama",
+        "Blockbusters"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Simhadri / Singamalai",
+      "description": "An all-time Telugu industry blockbuster. Jr. NTR delivers a powerhouse performance as a devoted orphan raised by a landlord whose fierce past in Kerala resurfaces.",
+      "cast": [
+        "Jr. NTR",
+        "Bhumika Chawla",
+        "Ankita",
+        "Mukesh Rishi",
+        "Nasser"
+      ],
+      "musicDirector": "M. M. Keeravani",
+      "productionCompany": "VMC Productions",
+      "status": "Released",
+      "boxOffice": "Verified Industry Hit (2003)",
+      "posterUrl": "/assets/posters/simhadri.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=mzNUfHI8iMo",
+      "posterTheme": "crimson",
+      "highlights": [
+        "One of the highest-grossing Telugu films of its era",
+        "Earned widespread acclaim and CineMAA Best Actor recognition"
+      ],
+      "trailerType": "Re-Release Trailer",
+      "trailerLabel": "Simhadri Re-Release Theatrical Trailer",
+      "fullMovieUrl": "https://youtu.be/ZHBDvxB0Wdc?si=4LxhReUqYR67gQQe",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Simhadri%20(2003).mp4",
+      "songs": [
+        {
+          "id": "vsong-simhadri-2003-ammyenannanyena",
+          "title": "Ammye Nannanyena",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Simhadri/Ammye%20Nannanyena_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Simhadri/Ammye%20Nannanyena.mp3"
+        },
+        {
+          "id": "vsong-simhadri-2003-cheemacheema",
+          "title": "Cheema Cheema",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Simhadri/Cheema%20Cheema_.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Simhadri/Cheema%20Cheema.mp3"
+        },
+        {
+          "id": "vsong-simhadri-2003-chinnadammecheekulu",
+          "title": "Chinnadamme Cheekulu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Simhadri/Chinnadamme%20Cheekulu_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Simhadri/Chinnadamme%20Cheekulu.mp3"
+        },
+        {
+          "id": "vsong-simhadri-2003-chirakuanuko",
+          "title": "Chiraku Anuko",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Simhadri/Chiraku%20Anuko_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Simhadri/Chiraku%20Anuko.mp3"
+        },
+        {
+          "id": "vsong-simhadri-2003-nannedosyeeamaku",
+          "title": "Nannedo Syeeamaku",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Simhadri/Nannedo%20Syeeamaku_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Simhadri/Nannedo%20Syeeamaku.mp3"
+        },
+        {
+          "id": "vsong-simhadri-2003-simhadrikeralafight",
+          "title": "Simhadri kerala fight",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Simhadri/Simhadri%20kerala%20fight_.webm"
+        },
+        {
+          "id": "vsong-simhadri-2003-singamalai",
+          "title": "Singamalai",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Simhadri/Singamalai_.webm"
+        },
+        {
+          "id": "audio-simhadri-2003-nuvvuvijilesthey-7",
+          "title": "Nuvvu Vijilesthey",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Simhadri/Nuvvu%20Vijilesthey.mp3"
+        },
+        {
+          "id": "audio-simhadri-2003-singamalye-8",
+          "title": "Singamalye",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Simhadri/Singamalye.mp3"
+        }
+      ]
+    },
+    {
+      "id": "andhrawala-2004",
+      "title": "Andhrawala",
+      "releaseYear": 2004,
+      "releaseDate": "January 1, 2004",
+      "director": "Puri Jagannadh",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Early Career",
+        "Action"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Shankar Pehelwan / Munna (Dual Role)",
+      "description": "Jr. NTR’s first dual role, playing both a fearless labor leader in Mumbai and his spirited son seeking justice.",
+      "cast": [
+        "Jr. NTR",
+        "Rakshita",
+        "Sanghavi",
+        "Sayaji Shinde"
+      ],
+      "musicDirector": "Chakri",
+      "productionCompany": "Sri Lakshmi Narasimha Productions",
+      "status": "Released",
+      "posterUrl": "/assets/posters/andhrawala.jpg",
+      "posterTheme": "gold",
+      "fullMovieUrl": "https://youtu.be/uPYs3DsG9Kk?si=stBqzPdOH6sF6pFa",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Andhrawala%20(2004).mp4",
+      "songs": [
+        {
+          "id": "vsong-andhrawala-2004-gitchigitchi",
+          "title": "Gitchi Gitchi",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Chakri",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Andhrawala/Gitchi%20Gitchi.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Andhrawala/Gitchi%20Gitchi.mp3"
+        },
+        {
+          "id": "vsong-andhrawala-2004-kokkokolamissa",
+          "title": "Kokko Kolamissa",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Chakri",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Andhrawala/Kokko%20Kolamissa.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Andhrawala/Kokko%20Kolamissa.mp3"
+        },
+        {
+          "id": "vsong-andhrawala-2004-malleteegaroi",
+          "title": "Malle Teegaroi",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Chakri",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Andhrawala/Malle%20Teegaroi.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Andhrawala/Malleteegaroi.mp3"
+        },
+        {
+          "id": "vsong-andhrawala-2004-naireynairey",
+          "title": "Nairey Nairey",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Chakri",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Andhrawala/Nairey%20Nairey.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Andhrawala/Nairey%20Nairey.mp3"
+        },
+        {
+          "id": "vsong-andhrawala-2004-nipputunakai",
+          "title": "Nippu Tunakai",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Chakri",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Andhrawala/Nippu%20Tunakai.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Andhrawala/Nippu%20Tunakai.mp3"
+        },
+        {
+          "id": "vsong-andhrawala-2004-ungaunga",
+          "title": "Unga Unga",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Chakri",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Andhrawala/Unga%20Unga.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Andhrawala/Unga%20Unga.mp3"
+        }
+      ]
+    },
+    {
+      "id": "samba-2004",
+      "title": "Samba",
+      "releaseYear": 2004,
+      "releaseDate": "July 9, 2004",
+      "director": "V. V. Vinayak",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Early Career",
+        "Action",
+        "Drama"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Samba Siva Naidu",
+      "description": "Reuniting with V. V. Vinayak, Jr. NTR portrays a compassionate yet formidable man fighting faction violence to protect rural education.",
+      "cast": [
+        "Jr. NTR",
+        "Bhumika Chawla",
+        "Genelia D’Souza",
+        "Prakash Raj"
+      ],
+      "musicDirector": "Mani Sharma",
+      "productionCompany": "Santosh Shanthi Creations",
+      "status": "Released",
+      "posterUrl": "/assets/posters/samba.jpg",
+      "posterTheme": "crimson",
+      "fullMovieUrl": "https://youtu.be/jYMoiRmH-Hw?si=kZwJebi_KAFuNaCw",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Samba%20(2004).mkv",
+      "songs": [
+        {
+          "id": "audio-samba-2004-damdamare-0",
+          "title": "Dam Damare",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Samba/Dam%20Damare.mp3"
+        },
+        {
+          "id": "audio-samba-2004-kithakithalu-1",
+          "title": "Kitha Kithalu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Samba/Kitha%20Kithalu.mp3"
+        },
+        {
+          "id": "audio-samba-2004-luxemberglux-2",
+          "title": "Luxemberg Lux",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Samba/Luxemberg%20Lux.mp3"
+        },
+        {
+          "id": "audio-samba-2004-namasthenamathae-3",
+          "title": "Namasthe Namathae",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Samba/Namasthe%20Namathae.mp3"
+        },
+        {
+          "id": "audio-samba-2004-nandamurichandamama-4",
+          "title": "Nandamuri Chandamama",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Samba/Nandamuri%20Chandamama.mp3"
+        },
+        {
+          "id": "audio-samba-2004-tagilandirabba-5",
+          "title": "Tagilandi Rabba",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Samba/Tagilandi%20Rabba.mp3"
+        }
+      ]
+    },
+    {
+      "id": "naa-alludu-2005",
+      "title": "Naa Alludu",
+      "releaseYear": 2005,
+      "releaseDate": "January 14, 2005",
+      "director": "Vara Mullapudi",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Romance"
+      ],
+      "categories": [
+        "Early Career",
+        "Comedy",
+        "Romance"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Karthik / Murugan",
+      "description": "A breezy comedy-action entertainer centered on a spirited young man attempting to win over an arrogant industrialist.",
+      "cast": [
+        "Jr. NTR",
+        "Shriya Saran",
+        "Genelia D’Souza",
+        "Ramya Krishnan"
+      ],
+      "musicDirector": "Devi Sri Prasad",
+      "productionCompany": "Gemini Film Circuit",
+      "status": "Released",
+      "posterUrl": "/assets/posters/naa-alludu.jpg",
+      "posterTheme": "gold",
+      "fullMovieUrl": "https://youtu.be/iCqzRVDJz-0?si=PLCk-oACrni5tUXi",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Naa%20Alludu%20(2005).mp4",
+      "songs": [
+        {
+          "id": "vsong-naa-alludu-2005-andalabommaro",
+          "title": "Andala Bommaro",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Naa%20Alludu/Andala%20Bommaro_.webm"
+        },
+        {
+          "id": "vsong-naa-alludu-2005-sayyasayyare",
+          "title": "Sayya Sayyare",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Naa%20Alludu/Sayya%20Sayyare_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Naa%20Alludu/Sayya%20Sayyare.mp3"
+        },
+        {
+          "id": "audio-naa-alludu-2005-andaalabommaro-2",
+          "title": "Andaala Bommaro",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Naa%20Alludu/Andaala%20Bommaro.mp3"
+        },
+        {
+          "id": "audio-naa-alludu-2005-kandichenukada-3",
+          "title": "Kandi Chenu Kada",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Naa%20Alludu/Kandi%20Chenu%20Kada.mp3"
+        },
+        {
+          "id": "audio-naa-alludu-2005-nadumuchooste-4",
+          "title": "Nadumu Chooste",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Naa%20Alludu/Nadumu%20Chooste.mp3"
+        },
+        {
+          "id": "audio-naa-alludu-2005-pattukopattuko-5",
+          "title": "Pattuko Pattuko",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Naa%20Alludu/Pattuko%20Pattuko.mp3"
+        },
+        {
+          "id": "audio-naa-alludu-2005-pillachooste-6",
+          "title": "Pilla Chooste",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Naa%20Alludu/Pilla%20Chooste.mp3"
+        },
+        {
+          "id": "audio-naa-alludu-2005-yempeerumurugan-7",
+          "title": "Yem Peeru Murugan",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Naa%20Alludu/Yem%20Peeru%20Murugan.mp3"
+        }
+      ]
+    },
+    {
+      "id": "narasimhudu-2005",
+      "title": "Narasimhudu",
+      "releaseYear": 2005,
+      "releaseDate": "May 20, 2005",
+      "director": "B. Gopal",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Early Career",
+        "Action"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Kondaveeti Narasimhudu",
+      "description": "An action drama focusing on an upright man who confronts entrenched feudal injustice.",
+      "cast": [
+        "Jr. NTR",
+        "Ameesha Patel",
+        "Sameera Reddy",
+        "Ashish Vidyarthi"
+      ],
+      "musicDirector": "Mani Sharma",
+      "productionCompany": "Sri Eshwari Parameshwari Productions",
+      "status": "Released",
+      "posterUrl": "/assets/posters/narasimhudu.jpg",
+      "posterTheme": "classic",
+      "fullMovieUrl": "https://youtu.be/1r7emQRcKU0?si=3BZnAPmR6yrIcdpd",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Narasimhudu%20(2005).mp4",
+      "songs": [
+        {
+          "id": "vsong-narasimhudu-2005-yelukonayaka",
+          "title": "Yeluko Nayaka",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Narasimhudu/Yeluko%20Nayaka.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Narasimhudu/Yeluko%20Nayaka.mp3"
+        },
+        {
+          "id": "audio-narasimhudu-2005-krishnamurariki-1",
+          "title": "Krishnamurariki",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Narasimhudu/Krishnamurariki.mp3"
+        },
+        {
+          "id": "audio-narasimhudu-2005-muddochekopalu-2",
+          "title": "Muddoche Kopalu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Narasimhudu/Muddoche%20Kopalu.mp3"
+        },
+        {
+          "id": "audio-narasimhudu-2005-muddulagopala-3",
+          "title": "Muddula Gopala",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Narasimhudu/Muddula%20Gopala.mp3"
+        },
+        {
+          "id": "audio-narasimhudu-2005-rajamandrike-4",
+          "title": "Rajamandrike",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Narasimhudu/Rajamandrike.mp3"
+        },
+        {
+          "id": "audio-narasimhudu-2005-singusingu-5",
+          "title": "Singu Singu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Narasimhudu/Singu%20Singu.mp3"
+        },
+        {
+          "id": "audio-narasimhudu-2005-slokam-6",
+          "title": "Slokam",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Narasimhudu/Slokam.mp3"
+        }
+      ]
+    },
+    {
+      "id": "ashok-2006",
+      "title": "Ashok",
+      "releaseYear": 2006,
+      "releaseDate": "July 13, 2006",
+      "director": "Surender Reddy",
+      "genres": [
+        "Action",
+        "Romance"
+      ],
+      "categories": [
+        "Action",
+        "Romance"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Ashok",
+      "description": "A sleek action romance in which a rebellious young man defends a dancer against an underworld syndicate.",
+      "cast": [
+        "Jr. NTR",
+        "Sameera Reddy",
+        "Prakash Raj",
+        "Sonu Sood"
+      ],
+      "musicDirector": "Mani Sharma",
+      "productionCompany": "Sri Sai Ram Creations",
+      "status": "Released",
+      "posterUrl": "/assets/posters/ashok.jpg",
+      "posterTheme": "crimson",
+      "fullMovieUrl": "https://youtu.be/VbvT7-GcQGo?si=NSwsoQ8hf86w2Elq",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Ashok%20(2006).mkv",
+      "songs": [
+        {
+          "id": "vsong-ashok-2006-golagola",
+          "title": "Gola Gola",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Ashok/Gola%20Gola_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ashok/Gola%20Gola.mp3"
+        },
+        {
+          "id": "vsong-ashok-2006-jabiliki",
+          "title": "Jabiliki",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Ashok/Jabiliki_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ashok/Jabiliki.mp3"
+        },
+        {
+          "id": "vsong-ashok-2006-mumtajumahalu",
+          "title": "Mumtaju Mahalu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Ashok/Mumtaju%20Mahalu.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ashok/Mumtaju%20Mahalu.mp3"
+        },
+        {
+          "id": "vsong-ashok-2006-nuvvasalu",
+          "title": "Nuvvasalu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Ashok/Nuvvasalu_.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ashok/Nuvvasalu.mp3"
+        },
+        {
+          "id": "vsong-ashok-2006-okachinni",
+          "title": "Oka Chinni",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Ashok/Oka%20Chinni_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ashok/Oka%20Chinni.mp3"
+        },
+        {
+          "id": "vsong-ashok-2006-yekanthagaunna",
+          "title": "Yekanthaga Unna",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Ashok/Yekanthaga%20Unna_.webm"
+        },
+        {
+          "id": "audio-ashok-2006-yekantanga-6",
+          "title": "Yekantanga",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ashok/Yekantanga.mp3"
+        }
+      ]
+    },
+    {
+      "id": "rakhi-2006",
+      "title": "Rakhi",
+      "releaseYear": 2006,
+      "releaseDate": "December 22, 2006",
+      "director": "Krishna Vamsi",
+      "genres": [
+        "Drama",
+        "Action"
+      ],
+      "categories": [
+        "Drama",
+        "Action"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Ramakrishna (Rakhi)",
+      "description": "Widely regarded as one of Jr. NTR’s most intense dramatic performances, playing an ordinary railway employee driven to vigilante fury after a personal tragedy.",
+      "cast": [
+        "Jr. NTR",
+        "Ileana D’Cruz",
+        "Charmme Kaur",
+        "Sunil",
+        "Suhasini Maniratnam"
+      ],
+      "musicDirector": "Devi Sri Prasad",
+      "productionCompany": "Sri Venkateswara Creations",
+      "status": "Released",
+      "posterUrl": "/assets/posters/rakhi.jpg",
+      "posterTheme": "crimson",
+      "highlights": [
+        "Critically acclaimed emotional climax and courtroom monologue"
+      ],
+      "fullMovieUrl": "https://youtu.be/pcPuwddoDNg?si=XyfCFxlU7yV3iv2i",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Rakhi%20(2006).mp4",
+      "songs": [
+        {
+          "id": "vsong-rakhi-2006-jarajara",
+          "title": "Jara Jara",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Rakhi/Jara%20Jara_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Rakhi/Jara%20Jara.mp3"
+        },
+        {
+          "id": "vsong-rakhi-2006-kallalokalagni",
+          "title": "Kallalo Kalagni",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Rakhi/Kallalo%20Kalagni.mp4"
+        },
+        {
+          "id": "vsong-rakhi-2006-rakhirakhi",
+          "title": "Rakhi Rakhi",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Rakhi/Rakhi%20Rakhi_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Rakhi/Rakhi%20Rakhi.mp3"
+        },
+        {
+          "id": "vsong-rakhi-2006-vasthavavasthava",
+          "title": "Vasthava Vasthava",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Rakhi/Vasthava%20Vasthava_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Rakhi/Vasthava%20Vasthava.mp3"
+        },
+        {
+          "id": "audio-rakhi-2006-kallallo-4",
+          "title": "Kallallo",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Rakhi/Kallallo.mp3"
+        },
+        {
+          "id": "audio-rakhi-2006-ninnuchoosthey-5",
+          "title": "Ninnu Choosthey",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Rakhi/Ninnu%20Choosthey.mp3"
+        },
+        {
+          "id": "audio-rakhi-2006-rangurabba-6",
+          "title": "Rangu Rabba",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Rakhi/Rangu%20Rabba.mp3"
+        }
+      ]
+    },
+    {
+      "id": "yamadonga-2007",
+      "title": "Yamadonga",
+      "releaseYear": 2007,
+      "releaseDate": "August 15, 2007",
+      "director": "S. S. Rajamouli",
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Action"
+      ],
+      "categories": [
+        "Action",
+        "Comedy",
+        "Blockbusters"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Raja",
+      "description": "A socio-fantasy blockbuster reuniting Jr. NTR with S. S. Rajamouli. Featuring classic Telugu mythological satire, dazzling choreography, and a memorable physical transformation.",
+      "cast": [
+        "Jr. NTR",
+        "Priyamani",
+        "Mamta Mohandas",
+        "Mohan Babu"
+      ],
+      "musicDirector": "M. M. Keeravani",
+      "productionCompany": "Visvamitra Creations",
+      "status": "Released",
+      "boxOffice": "Verified Super Hit (2007)",
+      "posterUrl": "/assets/posters/yamadonga.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=Pe0sfX_rcaw",
+      "posterTheme": "gold",
+      "highlights": [
+        "Won Filmfare Award for Best Actor – Telugu",
+        "Won CineMAA Best Actor Award"
+      ],
+      "trailerType": "Re-Release Trailer",
+      "trailerLabel": "Yamadonga 4K Re-Release Trailer",
+      "fullMovieUrl": "https://youtu.be/rvqSV5Dgmio?si=pzifZ2WUs0CJp1sN",
+      "songs": [
+        {
+          "id": "song-yama-nachore",
+          "title": "Nachore Nachore",
+          "singer": "Deepu, Ganga",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=yDbhIEM8gKk",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Yamadonga/Nachore%20Nachore_.webm"
+        },
+        {
+          "id": "vsong-yamadonga-2007-nuvvumuttukunte",
+          "title": "Nuvvu Muttukunte",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Yamadonga/Nuvvu%20Muttukunte_.webm"
+        },
+        {
+          "id": "vsong-yamadonga-2007-rabbarugajulu",
+          "title": "Rabbaru Gajulu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Yamadonga/Rabbaru%20Gajulu_.webm"
+        },
+        {
+          "id": "vsong-yamadonga-2007-youngyama",
+          "title": "Young Yama",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Yamadonga/Young%20Yama.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Yamadonga/Young%20Yama.mp3"
+        },
+        {
+          "id": "audio-yamadonga-2007-bambharalachumbhanala-4",
+          "title": "Bambharala Chumbhanala",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Yamadonga/Bambharala%20Chumbhanala.mp3"
+        },
+        {
+          "id": "audio-yamadonga-2007-chalachallagagali-5",
+          "title": "Chala Challaga Gali",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Yamadonga/Chala%20Challaga%20Gali.mp3"
+        },
+        {
+          "id": "audio-yamadonga-2007-nachore-6",
+          "title": "Na Chore",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Yamadonga/Na%20Chore.mp3"
+        },
+        {
+          "id": "audio-yamadonga-2007-noonoogumeesalodu-7",
+          "title": "Noonoogu Meesalodu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Yamadonga/Noonoogu%20Meesalodu.mp3"
+        },
+        {
+          "id": "audio-yamadonga-2007-nuvmuttukunte-8",
+          "title": "Nuv Muttukunte",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Yamadonga/Nuv%20Muttukunte.mp3"
+        },
+        {
+          "id": "audio-yamadonga-2007-olammithikkareginda-9",
+          "title": "O Lammi Thikkareginda",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Yamadonga/O%20Lammi%20Thikkareginda.mp3"
+        },
+        {
+          "id": "audio-yamadonga-2007-rubberugajulu-10",
+          "title": "Rubberu Gajulu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Yamadonga/Rubberu%20Gajulu.mp3"
+        },
+        {
+          "id": "audio-yamadonga-2007-srikarakarunda-11",
+          "title": "Srikarakarunda",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Yamadonga/Srikarakarunda.mp3"
+        }
+      ],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Yamadonga%20(2007).mp4"
+    },
+    {
+      "id": "kantri-2008",
+      "title": "Kantri",
+      "releaseYear": 2008,
+      "releaseDate": "May 9, 2008",
+      "director": "Meher Ramesh",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Action"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Kranthi (Kantri)",
+      "description": "Stylish action entertainer following Kranthi, a sharp-witted orphan infiltrating a crime cartel in Hong Kong and Hyderabad.",
+      "cast": [
+        "Jr. NTR",
+        "Hansika Motwani",
+        "Tanishaa Mukerji",
+        "Prakash Raj"
+      ],
+      "musicDirector": "Mani Sharma",
+      "productionCompany": "Vyjayanthi Movies",
+      "status": "Released",
+      "posterUrl": "/assets/posters/kantri.jpg",
+      "posterTheme": "classic",
+      "fullMovieUrl": "https://youtu.be/rHAtkDlxFqw?si=udh_DmUpfIRPDwII",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Kantri%20(2008).mp4",
+      "songs": [
+        {
+          "id": "audio-kantri-2008-ammaho-0",
+          "title": "Ammaho",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Kantri/Ammaho.mp3"
+        },
+        {
+          "id": "audio-kantri-2008-igocrazy-1",
+          "title": "I Go Crazy",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Kantri/I%20Go%20Crazy.mp3"
+        },
+        {
+          "id": "audio-kantri-2008-jantarmantar-2",
+          "title": "Jantar Mantar",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Kantri/Jantar%20Mantar.mp3"
+        },
+        {
+          "id": "audio-kantri-2008-nenokakantri-3",
+          "title": "Nenoka Kantri",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Kantri/Nenoka%20Kantri.mp3"
+        },
+        {
+          "id": "audio-kantri-2008-ramareyramarey-4",
+          "title": "Ramarey Ramarey",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Kantri/Ramarey%20Ramarey.mp3"
+        },
+        {
+          "id": "audio-kantri-2008-vayasunami-5",
+          "title": "Vayasunami",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Kantri/Vayasunami.mp3"
+        }
+      ]
+    },
+    {
+      "id": "adhurs-2010",
+      "title": "Adhurs",
+      "releaseYear": 2010,
+      "releaseDate": "January 13, 2010",
+      "director": "V. V. Vinayak",
+      "genres": [
+        "Comedy",
+        "Action"
+      ],
+      "categories": [
+        "Comedy",
+        "Action",
+        "Blockbusters"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Narasimha & Chari (Dual Role)",
+      "description": "A beloved Sankranthi action-comedy blockbuster showcasing Jr. NTR’s unmatched comic timing in dual roles as a street-smart undercover operative and his timid twin, Chari.",
+      "cast": [
+        "Jr. NTR",
+        "Nayanthara",
+        "Sheela",
+        "Brahmanandam",
+        "Mahesh Manjrekar"
+      ],
+      "musicDirector": "Devi Sri Prasad",
+      "productionCompany": "Vaishnavi Arts",
+      "status": "Released",
+      "boxOffice": "Verified Blockbuster (2010)",
+      "posterUrl": "/assets/posters/adhurs.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=Hi-FUUCORz4",
+      "posterTheme": "gold",
+      "highlights": [
+        "Cult-classic comedy pairing of Chari and Bhattu (Brahmanandam)"
+      ],
+      "trailerType": "Teaser",
+      "trailerLabel": "Adhurs Re-Release Teaser",
+      "fullMovieUrl": "https://youtu.be/na1c6Wh3hRY?si=7Q2dstyVwKao7tCv",
+      "songs": [
+        {
+          "id": "song-adhurs-assalaam",
+          "title": "Assalaam Valekum",
+          "singer": "Baba Sehgal",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=N8Rq70C2PkI",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Adhurs/Assalaam%20Valekum(1).mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Adhurs/Assalaam%20Valekum.mp3"
+        },
+        {
+          "id": "vsong-adhurs-2010-chandrakala",
+          "title": "Chandrakala",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Adhurs/Chandrakala_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Adhurs/Chandrakala.mp3"
+        },
+        {
+          "id": "vsong-adhurs-2010-chari",
+          "title": "Chari",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Adhurs/Chari.webm"
+        },
+        {
+          "id": "vsong-adhurs-2010-neethone",
+          "title": "Neethone",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Adhurs/Neethone.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Adhurs/Neethone.mp3"
+        },
+        {
+          "id": "vsong-adhurs-2010-pillanaavallakaadu",
+          "title": "Pilla Naa Valla Kaadu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Adhurs/Pilla%20Naa%20Valla%20Kaadu.webm"
+        },
+        {
+          "id": "vsong-adhurs-2010-shamboshivashambo",
+          "title": "Shambo Shiva Shambo",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Adhurs/Shambo%20Shiva%20Shambo.webm"
+        },
+        {
+          "id": "audio-adhurs-2010-chary-6",
+          "title": "Chary",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Adhurs/Chary.mp3"
+        },
+        {
+          "id": "audio-adhurs-2010-pillanavallakadu-7",
+          "title": "Pilla Navalla Kadu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Adhurs/Pilla%20Navalla%20Kadu.mp3"
+        },
+        {
+          "id": "audio-adhurs-2010-shivashambo-8",
+          "title": "Shiva Shambo",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Adhurs/Shiva%20Shambo.mp3"
+        }
+      ],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Adhurs%20(2010).mp4"
+    },
+    {
+      "id": "brindavanam-2010",
+      "title": "Brindavanam",
+      "releaseYear": 2010,
+      "releaseDate": "October 14, 2010",
+      "director": "Vamsi Paidipally",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "categories": [
+        "Romance",
+        "Comedy",
+        "Drama",
+        "Blockbusters"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Krishna (Krish)",
+      "description": "A warm, vibrant family romantic comedy in which Krishna pretends to be his friend’s lover to help her escape an unwanted arranged marriage, uniting a divided household.",
+      "cast": [
+        "Jr. NTR",
+        "Kajal Aggarwal",
+        "Samantha Ruth Prabhu",
+        "Prakash Raj",
+        "Srihari"
+      ],
+      "musicDirector": "S. S. Thaman",
+      "productionCompany": "Sri Venkateswara Creations",
+      "status": "Released",
+      "boxOffice": "Verified Super Hit (2010)",
+      "posterUrl": "/assets/posters/brindavanam.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=J9ZhAtJClsE",
+      "posterTheme": "emerald",
+      "trailerType": "Official Trailer",
+      "trailerLabel": "Brindavanam Official Trailer",
+      "fullMovieUrl": "https://youtu.be/A_xNa-YKyeE?si=gNWmhveMGPw9xxBd",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Brindavanam%20(2010).mp4",
+      "songs": [
+        {
+          "id": "vsong-brindavanam-2010-chinnadovaipu",
+          "title": "Chinnado Vaipu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Brindavanam/Chinnado%20Vaipu_.webm"
+        },
+        {
+          "id": "vsong-brindavanam-2010-eyiraja",
+          "title": "Eyi Raja",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Brindavanam/Eyi%20Raja.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Brindavanam/Eyi%20Raja.mp3"
+        },
+        {
+          "id": "vsong-brindavanam-2010-mojjarey",
+          "title": "Mojjarey",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Brindavanam/Mojjarey.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Brindavanam/Mojjarey.mp3"
+        },
+        {
+          "id": "vsong-brindavanam-2010-oopirage",
+          "title": "Oopirage",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Brindavanam/Oopirage.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Brindavanam/Oopirage.mp3"
+        },
+        {
+          "id": "vsong-brindavanam-2010-vachadura",
+          "title": "Vachadura",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Brindavanam/Vachadura.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Brindavanam/Vachadura.mp3"
+        },
+        {
+          "id": "vsong-brindavanam-2010-yuvakula",
+          "title": "Yuvakula",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Brindavanam/Yuvakula.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Brindavanam/Yuvakula.mp3"
+        },
+        {
+          "id": "audio-brindavanam-2010-chinnadhovypu-6",
+          "title": "Chinnadho Vypu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Brindavanam/Chinnadho%20Vypu.mp3"
+        },
+        {
+          "id": "audio-brindavanam-2010-nijamena-7",
+          "title": "Nijamena",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Brindavanam/Nijamena.mp3"
+        },
+        {
+          "id": "audio-brindavanam-2010-themeofhero-8",
+          "title": "Theme Of Hero",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Brindavanam/Theme%20Of%20Hero.mp3"
+        }
+      ]
+    },
+    {
+      "id": "shakti-2011",
+      "title": "Shakti",
+      "releaseYear": 2011,
+      "releaseDate": "April 1, 2011",
+      "director": "Meher Ramesh",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "categories": [
+        "Action"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Shakti / Rudra (Dual Role)",
+      "description": "A high-budget fantasy action thriller blending ancient temple guardians with international espionage.",
+      "cast": [
+        "Jr. NTR",
+        "Ileana D’Cruz",
+        "Jackie Shroff",
+        "Sonu Sood",
+        "Prabhu"
+      ],
+      "musicDirector": "Mani Sharma",
+      "productionCompany": "Vyjayanthi Movies",
+      "status": "Released",
+      "posterUrl": "/assets/posters/shakti.jpg",
+      "posterTheme": "crimson",
+      "fullMovieUrl": "https://youtu.be/uR5G7NJumj4?si=zmKcY3NfJy07Ubmh",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Shakti%20(2011).mp4",
+      "songs": [
+        {
+          "id": "vsong-shakti-2011-mahishasura",
+          "title": "Mahishasura",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Shakti/Mahishasura_.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Shakti/Mahishasura%20.mp3"
+        },
+        {
+          "id": "vsong-shakti-2011-mathilekapichiga",
+          "title": "Mathileka Pichiga",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Shakti/Mathileka%20Pichiga.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Shakti/Mathileka%20Pichiga.mp3"
+        },
+        {
+          "id": "vsong-shakti-2011-premadesam",
+          "title": "Prema Desam",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Shakti/Prema%20Desam_.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Shakti/Prema%20Desam.mp3"
+        },
+        {
+          "id": "vsong-shakti-2011-rudra",
+          "title": "Rudra",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Shakti/Rudra_.mp4"
+        },
+        {
+          "id": "vsong-shakti-2011-surrosurra",
+          "title": "Surro Surra",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Shakti/Surro%20Surra_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Shakti/Surro%20Surra.mp3"
+        },
+        {
+          "id": "vsong-shakti-2011-thaliyathaliya",
+          "title": "Thaliya Thaliya",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Shakti/Thaliya%20Thaliya_.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Shakti/Thaliya%20Thaliya.mp3"
+        },
+        {
+          "id": "vsong-shakti-2011-yamagaunde",
+          "title": "Yamaga Unde",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Shakti/Yamaga%20Unde.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Shakti/Yamaga%20Unde.mp3"
+        },
+        {
+          "id": "audio-shakti-2011-maharudhrashakthi-7",
+          "title": "Maha Rudhra Shakthi",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Mani Sharma",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Shakti/Maha%20Rudhra%20Shakthi.mp3"
+        }
+      ]
+    },
+    {
+      "id": "oosaravelli-2011",
+      "title": "Oosaravelli",
+      "releaseYear": 2011,
+      "releaseDate": "October 6, 2011",
+      "director": "Surender Reddy",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "categories": [
+        "Action",
+        "Drama"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Tony",
+      "description": "A stylish revenge thriller starring Jr. NTR as Tony, a resourceful mercenary whose unpredictable motives mask a deeply personal vendetta.",
+      "cast": [
+        "Jr. NTR",
+        "Tamannaah Bhatia",
+        "Prakash Raj",
+        "Shaam"
+      ],
+      "musicDirector": "Devi Sri Prasad",
+      "productionCompany": "Sri Venkateswara Cine Chitra",
+      "status": "Released",
+      "posterUrl": "/assets/posters/oosaravelli.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=Nz7A_vNq-lE",
+      "posterTheme": "classic",
+      "trailerType": "Re-Release Trailer",
+      "trailerLabel": "Oosaravelli Re-Release Trailer",
+      "fullMovieUrl": "https://youtu.be/DIQ_wPoreMc?si=bBDFsXvwhachCbZH",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Oosaravelli%20(2011).mp4",
+      "songs": [
+        {
+          "id": "vsong-oosaravelli-2011-brathakali",
+          "title": "Brathakali",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Oosaravelli/Brathakali.mp4"
+        },
+        {
+          "id": "vsong-oosaravelli-2011-dandiya",
+          "title": "Dandiya",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Oosaravelli/Dandiya.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Oosaravelli/Dandiya%20.mp3"
+        },
+        {
+          "id": "vsong-oosaravelli-2011-loveante",
+          "title": "Love Ante",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Oosaravelli/Love%20Ante.mp4"
+        },
+        {
+          "id": "vsong-oosaravelli-2011-nenantenaaku",
+          "title": "Nenante Naaku",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Oosaravelli/Nenante%20Naaku_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Oosaravelli/Nenante%20Naaku.mp3"
+        },
+        {
+          "id": "vsong-oosaravelli-2011-niharika",
+          "title": "Niharika",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Oosaravelli/Niharika_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Oosaravelli/Niharika.mp3"
+        },
+        {
+          "id": "vsong-oosaravelli-2011-srianjaneyam",
+          "title": "Sri Anjaneyam",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Oosaravelli/Sri%20Anjaneyam.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Oosaravelli/Sri%20Anjaneyam.mp3"
+        },
+        {
+          "id": "vsong-oosaravelli-2011-yelangoyelango",
+          "title": "Yelango Yelango",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Oosaravelli/Yelango%20Yelango_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Oosaravelli/Yelango%20Yelango.mp3"
+        },
+        {
+          "id": "audio-oosaravelli-2011-brathakaali-7",
+          "title": "Brathakaali",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Oosaravelli/Brathakaali.mp3"
+        },
+        {
+          "id": "audio-oosaravelli-2011-loveantecaring-8",
+          "title": "Love Ante Caring",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Oosaravelli/Love%20Ante%20Caring.mp3"
+        },
+        {
+          "id": "audio-oosaravelli-2011-oosaravelli-9",
+          "title": "Oosaravelli",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Oosaravelli/Oosaravelli.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dammu-2012",
+      "title": "Dammu",
+      "releaseYear": 2012,
+      "releaseDate": "April 27, 2012",
+      "director": "Boyapati Srinu",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Action",
+        "Drama"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Ramachandra / Raja Vijayadhwaja Sri Simha",
+      "description": "An intense rural action drama directed by Boyapati Srinu about an orphan adopted by a royal clan to restore peace amid ancestral rivalries.",
+      "cast": [
+        "Jr. NTR",
+        "Trisha Krishnan",
+        "Karthika Nair",
+        "Nassar"
+      ],
+      "musicDirector": "M. M. Keeravani",
+      "productionCompany": "Creative Commercials",
+      "status": "Released",
+      "posterUrl": "/assets/posters/dammu.jpg",
+      "posterTheme": "crimson",
+      "fullMovieUrl": "https://youtu.be/lBOUjAhM2Kw?si=Q7z9Gh57Y_YHrKGs",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Dhammu%20(2012).mp4",
+      "songs": [
+        {
+          "id": "vsong-dammu-2012-dhammu4k",
+          "title": "Dhammu 4k",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Dhammu/Dhammu%204k.webm"
+        },
+        {
+          "id": "vsong-dammu-2012-olilly",
+          "title": "O Lilly",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Dhammu/O%20Lilly.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Dhammu/O%20Lilly.mp3"
+        },
+        {
+          "id": "vsong-dammu-2012-rajavasireddy",
+          "title": "Raja Vasi Reddy",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Dhammu/Raja%20Vasi%20Reddy.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Dhammu/Raja%20Vasi%20Reddy.mp3"
+        },
+        {
+          "id": "vsong-dammu-2012-ruler",
+          "title": "Ruler",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Dhammu/Ruler.mp4"
+        },
+        {
+          "id": "audio-dammu-2012-dhammu-4",
+          "title": "Dhammu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Dhammu/Dhammu.mp3"
+        },
+        {
+          "id": "audio-dammu-2012-roolarversion2-5",
+          "title": "Roolar (Version 2)",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Dhammu/Roolar%20(Version%202).mp3"
+        },
+        {
+          "id": "audio-dammu-2012-roolar-6",
+          "title": "Roolar",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Dhammu/Roolar.mp3"
+        },
+        {
+          "id": "audio-dammu-2012-vaastubagunde-7",
+          "title": "Vaastu Bagunde",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Dhammu/Vaastu%20Bagunde.mp3"
+        }
+      ]
+    },
+    {
+      "id": "baadshah-2013",
+      "title": "Baadshah",
+      "releaseYear": 2013,
+      "releaseDate": "April 5, 2013",
+      "director": "Srinu Vaitla",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "categories": [
+        "Action",
+        "Comedy",
+        "Blockbusters"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Rama Rao (Baadshah)",
+      "description": "A slick globetrotting action-comedy hit set across Milan and Bangkok, following a sharp undercover strategist dismantling an international crime syndicate.",
+      "cast": [
+        "Jr. NTR",
+        "Kajal Aggarwal",
+        "Navdeep",
+        "Brahmanandam",
+        "M. S. Narayana"
+      ],
+      "musicDirector": "S. S. Thaman",
+      "productionCompany": "Parameswara Art Productions",
+      "status": "Released",
+      "boxOffice": "Verified Commercial Hit (2013)",
+      "posterUrl": "/assets/posters/baadshah.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=YorahyARrpo",
+      "posterTheme": "gold",
+      "trailerType": "Teaser",
+      "trailerLabel": "Baadshah First Look Teaser",
+      "fullMovieUrl": "https://youtu.be/k-fT-UF1BOg?si=BOGhwUYEtqnmnlfo",
+      "songs": [
+        {
+          "id": "song-baadshah-title",
+          "title": "Baadshah Title Song",
+          "singer": "Hemachandra, Geetha Madhuri, Shefali Alvares",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=fz83AhcsUQg"
+        },
+        {
+          "id": "vsong-baadshah-2013-baadshah",
+          "title": "Baadshah",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Baadshah/Baadshah_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Baadshah/Baadshah.mp3"
+        },
+        {
+          "id": "vsong-baadshah-2013-banthipoolajanaki",
+          "title": "Banthi Poola Janaki",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Baadshah/Banthi%20Poola%20Janaki_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Baadshah/Banthi%20Poola%20Janaki.mp3"
+        },
+        {
+          "id": "vsong-baadshah-2013-diamondgirl",
+          "title": "Diamond Girl",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Baadshah/Diamond%20Girl_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Baadshah/Diamond%20Girl.mp3"
+        },
+        {
+          "id": "vsong-baadshah-2013-sairosairo",
+          "title": "Sairo sairo",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Baadshah/Sairo%20sairo.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Baadshah/Sairo%20Sairo.mp3"
+        },
+        {
+          "id": "vsong-baadshah-2013-endsongs",
+          "title": "end songs",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Baadshah/end%20songs.mp4"
+        },
+        {
+          "id": "vsong-baadshah-2013-mashupsongsdance",
+          "title": "mashup songs dance",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Baadshah/mashup%20songs%20dance.mp4"
+        },
+        {
+          "id": "vsong-baadshah-2013-rangoli",
+          "title": "rangoli",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Baadshah/rangoli.mp4"
+        },
+        {
+          "id": "vsong-baadshah-2013-welcomekanakam",
+          "title": "welcome kanakam",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Baadshah/welcome%20kanakam.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Baadshah/Welcome%20Kanakam.mp3"
+        },
+        {
+          "id": "audio-baadshah-2013-rangolirangoli-9",
+          "title": "Rangoli Rangoli",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Baadshah/Rangoli%20Rangoli.mp3"
+        }
+      ],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Baadshah%20(2013).mp4"
+    },
+    {
+      "id": "ramayya-vasthavayya-2013",
+      "title": "Ramayya Vasthavayya",
+      "releaseYear": 2013,
+      "releaseDate": "October 11, 2013",
+      "director": "Harish Shankar",
+      "genres": [
+        "Action",
+        "Romance",
+        "Drama"
+      ],
+      "categories": [
+        "Action",
+        "Romance",
+        "Drama"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Nandu / Ramu",
+      "description": "An action romance about a college student whose carefree charm conceals a fiercely protective mission.",
+      "cast": [
+        "Jr. NTR",
+        "Samantha Ruth Prabhu",
+        "Shruti Haasan",
+        "Mukesh Rishi"
+      ],
+      "musicDirector": "S. S. Thaman",
+      "productionCompany": "Sri Venkateswara Creations",
+      "status": "Released",
+      "posterUrl": "/assets/posters/ramayya-vasthavayya.jpg",
+      "posterTheme": "classic",
+      "fullMovieUrl": "https://youtu.be/tVLu60NDjZY?si=CJijvlBZaZwPTRej",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Ramayya%20Vasthavayya%20(2013).mp4",
+      "songs": [
+        {
+          "id": "audio-ramayya-vasthavayya-2013-idhiranarangam-0",
+          "title": "Idhi Ranarangam",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ramayya%20Vasthavayya/Idhi%20Ranarangam.mp3"
+        },
+        {
+          "id": "audio-ramayya-vasthavayya-2013-jabillinuvve-1",
+          "title": "Jabilli Nuvve",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ramayya%20Vasthavayya/Jabilli%20Nuvve.mp3"
+        },
+        {
+          "id": "audio-ramayya-vasthavayya-2013-kurrayeedu-2",
+          "title": "Kurrayeedu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ramayya%20Vasthavayya/Kurrayeedu.mp3"
+        },
+        {
+          "id": "audio-ramayya-vasthavayya-2013-neneppudaina-3",
+          "title": "Neneppudaina",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ramayya%20Vasthavayya/Neneppudaina.mp3"
+        },
+        {
+          "id": "audio-ramayya-vasthavayya-2013-olailaa-4",
+          "title": "O Lailaa",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ramayya%20Vasthavayya/O%20Lailaa.mp3"
+        },
+        {
+          "id": "audio-ramayya-vasthavayya-2013-pandagachesko-5",
+          "title": "Pandaga Chesko",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Ramayya%20Vasthavayya/Pandaga%20Chesko.mp3"
+        }
+      ]
+    },
+    {
+      "id": "rabhasa-2014",
+      "title": "Rabhasa",
+      "releaseYear": 2014,
+      "releaseDate": "August 29, 2014",
+      "director": "Santosh Srinivas",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "categories": [
+        "Action",
+        "Comedy"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Karthik",
+      "description": "A commercial family action-comedy centered on Karthik’s quest to reunite estranged relatives.",
+      "cast": [
+        "Jr. NTR",
+        "Samantha Ruth Prabhu",
+        "Pranitha Subhash",
+        "Brahmanandam"
+      ],
+      "musicDirector": "S. S. Thaman",
+      "productionCompany": "Sri Lakshmi Narasimha Productions",
+      "status": "Released",
+      "posterUrl": "/assets/posters/rabhasa.jpg",
+      "posterTheme": "gold",
+      "trailerUrl": "https://www.youtube.com/watch?v=QM7VNC-VckY",
+      "trailerType": "Official Trailer",
+      "trailerLabel": "Rabhasa Official Theatrical Trailer",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Rabhasa%20(2014).mkv",
+      "songs": [
+        {
+          "id": "audio-rabhasa-2014-damdamare-0",
+          "title": "Dam Damare",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Rabhasa/Dam%20Damare.mp3"
+        },
+        {
+          "id": "audio-rabhasa-2014-garamgaramchilaka-1",
+          "title": "Garam Garam Chilaka",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Rabhasa/Garam%20Garam%20Chilaka.mp3"
+        },
+        {
+          "id": "audio-rabhasa-2014-hawahawa-2",
+          "title": "Hawa Hawa",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Rabhasa/Hawa%20Hawa.mp3"
+        },
+        {
+          "id": "audio-rabhasa-2014-maarsalaam-3",
+          "title": "Maar Salaam",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Rabhasa/Maar%20Salaam.mp3"
+        },
+        {
+          "id": "audio-rabhasa-2014-rakaasirakaasi-4",
+          "title": "Rakaasi Rakaasi",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Rabhasa/Rakaasi%20Rakaasi.mp3"
+        }
+      ]
+    },
+    {
+      "id": "temper-2015",
+      "title": "Temper",
+      "releaseYear": 2015,
+      "releaseDate": "February 13, 2015",
+      "director": "Puri Jagannadh",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "categories": [
+        "Action",
+        "Drama",
+        "Blockbusters"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Inspector Daya",
+      "description": "A transformative career milestone. Jr. NTR delivers a tour-de-force turn as Daya, a brazenly corrupt police officer whose conscience awakens after witnessing a grave injustice.",
+      "cast": [
+        "Jr. NTR",
+        "Kajal Aggarwal",
+        "Prakash Raj",
+        "Posani Krishna Murali"
+      ],
+      "musicDirector": "Anup Rubens (Songs) / Mani Sharma (Score)",
+      "productionCompany": "Parameswara Art Productions",
+      "status": "Released",
+      "boxOffice": "Verified Commercial Blockbuster (2015)",
+      "posterUrl": "/assets/posters/temper.jpg",
+      "posterTheme": "crimson",
+      "highlights": [
+        "Marked a decisive artistic turning point in Jr. NTR’s career",
+        "Remade in Hindi as Simmba and Tamil as Ayogya"
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=FTKD7gcEsVc",
+      "trailerType": "Official Trailer",
+      "trailerLabel": "Temper Official Theatrical Trailer",
+      "songs": [
+        {
+          "id": "song-temper-title",
+          "title": "Temper Title Song",
+          "singer": "Uma Neha, Bhargavi Pillai",
+          "musicDirector": "Anup Rubens",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GtB8xW--JxY",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Temper/Temper%20Title%20Song.mp4"
+        },
+        {
+          "id": "vsong-temper-2015-choolengeaasma",
+          "title": "Choolenge Aasma",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anup Rubens (Songs) / Mani Sharma (Score)",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Temper/Choolenge%20Aasma_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Temper/Choolenge%20Aasma.mp3"
+        },
+        {
+          "id": "audio-temper-2015-devudaa-2",
+          "title": "Devudaa",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anup Rubens (Songs) / Mani Sharma (Score)",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Temper/Devudaa.mp3"
+        },
+        {
+          "id": "audio-temper-2015-ittagerecchipodham-3",
+          "title": "Ittage Recchipodham",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anup Rubens (Songs) / Mani Sharma (Score)",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Temper/Ittage%20Recchipodham.mp3"
+        },
+        {
+          "id": "audio-temper-2015-onemoretime-4",
+          "title": "One More Time",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anup Rubens (Songs) / Mani Sharma (Score)",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Temper/One%20More%20Time.mp3"
+        },
+        {
+          "id": "audio-temper-2015-tempertheme-5",
+          "title": "Temper Theme",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anup Rubens (Songs) / Mani Sharma (Score)",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Temper/Temper%20Theme.mp3"
+        },
+        {
+          "id": "audio-temper-2015-temper-6",
+          "title": "Temper",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anup Rubens (Songs) / Mani Sharma (Score)",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Temper/Temper.mp3"
+        }
+      ],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Temper%20(2015).mp4"
+    },
+    {
+      "id": "nannaku-prematho-2016",
+      "title": "Nannaku Prematho",
+      "releaseYear": 2016,
+      "releaseDate": "January 13, 2016",
+      "director": "Sukumar",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Action"
+      ],
+      "categories": [
+        "Drama",
+        "Action",
+        "Blockbusters"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Abhiram",
+      "description": "A cerebral revenge drama set in London. Jr. NTR plays Abhiram, a brilliant strategist executing a calculated financial takedown to honor his ailing father’s final wish.",
+      "cast": [
+        "Jr. NTR",
+        "Rakul Preet Singh",
+        "Jagapathi Babu",
+        "Rajendra Prasad"
+      ],
+      "musicDirector": "Devi Sri Prasad",
+      "productionCompany": "Sri Venkateswara Cine Chitra / Reliance Entertainment",
+      "status": "Released",
+      "boxOffice": "Verified Commercial Hit (2016)",
+      "posterUrl": "/assets/posters/nannaku-prematho.jpg",
+      "posterTheme": "gold",
+      "highlights": [
+        "Won Filmfare Award for Best Actor – Telugu",
+        "Won Nandi Award for Best Actor",
+        "Jr. NTR’s first $2M+ North America grosser"
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=IZx-fs1pQ-w",
+      "trailerType": "Official Trailer",
+      "trailerLabel": "Nannaku Prematho Official Theatrical Trailer",
+      "songs": [
+        {
+          "id": "song-np-follow",
+          "title": "Follow Follow",
+          "singer": "Devi Sri Prasad",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=MFX1wENYymA",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Nannaku%20Prematho_/Follow%20Follow_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Nannaku%20Prematho/Follow%20Follow.mp3"
+        },
+        {
+          "id": "vsong-nannaku-prematho-2016-lovemeagain",
+          "title": "Love Me Again",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Nannaku%20Prematho_/Love%20Me%20Again_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Nannaku%20Prematho/Love%20Me%20Again.mp3"
+        },
+        {
+          "id": "vsong-nannaku-prematho-2016-namanasuneelo",
+          "title": "Na Manasu Neelo",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Nannaku%20Prematho_/Na%20Manasu%20Neelo_.webm"
+        },
+        {
+          "id": "audio-nannaku-prematho-2016-dontstop-3",
+          "title": "Dont Stop",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Nannaku%20Prematho/Dont%20Stop.mp3"
+        },
+        {
+          "id": "audio-nannaku-prematho-2016-lovedhebba-4",
+          "title": "Love Dhebba",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Nannaku%20Prematho/Love%20Dhebba.mp3"
+        },
+        {
+          "id": "audio-nannaku-prematho-2016-naamanasuneelo-5",
+          "title": "Naa Manasu Neelo",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Nannaku%20Prematho/Naa%20Manasu%20Neelo.mp3"
+        },
+        {
+          "id": "audio-nannaku-prematho-2016-nannaku-6",
+          "title": "Nannaku",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Nannaku%20Prematho/Nannaku.mp3"
+        }
+      ],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Nannaku%20Prematho%20(2016)%20.mp4"
+    },
+    {
+      "id": "janatha-garage-2016",
+      "title": "Janatha Garage",
+      "releaseYear": 2016,
+      "releaseDate": "September 1, 2016",
+      "director": "Koratala Siva",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Action",
+        "Drama",
+        "Blockbusters"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Anand",
+      "description": "A towering commercial blockbuster pairing Jr. NTR with Malayalam legend Mohanlal. Anand, an environmental activist from Mumbai, joins his estranged uncle’s vigilante repair garage in Hyderabad.",
+      "cast": [
+        "Jr. NTR",
+        "Mohanlal",
+        "Samantha Ruth Prabhu",
+        "Nithya Menen"
+      ],
+      "musicDirector": "Devi Sri Prasad",
+      "productionCompany": "Mythri Movie Makers",
+      "status": "Released",
+      "boxOffice": "Verified Blockbuster (₹135+ Cr Worldwide Gross)",
+      "posterUrl": "/assets/posters/janatha-garage.jpg",
+      "posterTheme": "emerald",
+      "highlights": [
+        "Highest-grossing Telugu film of 2016",
+        "Won Nandi Award & SIIMA Award for Best Actor"
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=umaliYUNEos",
+      "trailerType": "Official Trailer",
+      "trailerLabel": "Janatha Garage Official Theatrical Trailer",
+      "songs": [
+        {
+          "id": "song-jg-pranaamam",
+          "title": "Pranaamam",
+          "singer": "Shankar Mahadevan",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=uIhizUvC5-8",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Janatha%20Garage/Pranaamam.mp3"
+        },
+        {
+          "id": "song-jg-apple",
+          "title": "Apple Beauty",
+          "singer": "Yazin Nizar, Neha Bhasin",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4LxmxJUzPcg",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Janatha%20Garage_/Apple%20Beauty_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Janatha%20Garage/Apple%20Beauty.mp3"
+        },
+        {
+          "id": "song-jg-pakka",
+          "title": "Pakka Local",
+          "singer": "Sagar, Geetha Madhuri",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GFEj1vnhvxA",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Janatha%20Garage_/Pakka%20Local_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Janatha%20Garage/Pakka%20Local.mp3"
+        },
+        {
+          "id": "vsong-janatha-garage-2016-jayahojanatha",
+          "title": "Jayaho Janatha",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Janatha%20Garage_/Jayaho%20Janatha_.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Janatha%20Garage/Jayaho%20Janatha.mp3"
+        },
+        {
+          "id": "audio-janatha-garage-2016-neeselvadigi-4",
+          "title": "Nee Selvadigi",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Janatha%20Garage/Nee%20Selvadigi.mp3"
+        },
+        {
+          "id": "audio-janatha-garage-2016-rockonbro-5",
+          "title": "Rock On Bro",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Janatha%20Garage/Rock%20On%20Bro.mp3"
+        }
+      ],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Janatha%20Garage%20(2016).mp4"
+    },
+    {
+      "id": "jai-lava-kusa-2017",
+      "title": "Jai Lava Kusa",
+      "releaseYear": 2017,
+      "releaseDate": "September 21, 2017",
+      "director": "K. S. Ravindra (Bobby)",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Action",
+        "Drama",
+        "Blockbusters"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Jai / Lava Kumar / Kusa (Triple Role)",
+      "description": "A virtuoso acting showcase featuring Jr. NTR in three sharply distinct roles as separated triplets—including the complex, stammering antagonist-antihero Jai (\"Raavana\").",
+      "cast": [
+        "Jr. NTR",
+        "Raashi Khanna",
+        "Nivetha Thomas",
+        "Ronit Roy"
+      ],
+      "musicDirector": "Devi Sri Prasad",
+      "productionCompany": "N. T. R. Arts",
+      "status": "Released",
+      "boxOffice": "Verified Blockbuster (2017)",
+      "posterUrl": "/assets/posters/jai-lava-kusa.jpg",
+      "posterTheme": "crimson",
+      "highlights": [
+        "Widely praised triple-role performance as Jai, Lava, and Kusa"
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=5N-wb-OGa1I",
+      "trailerType": "Official Trailer",
+      "trailerLabel": "Jai Lava Kusa Official Theatrical Trailer",
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Jai%20Lava%20Kusa%20(2017).mp4",
+      "songs": [
+        {
+          "id": "vsong-jai-lava-kusa-2017-andhamainalokam",
+          "title": "Andhamaina Lokam",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Jai%20Lava%20Kusa/Andhamaina%20Lokam.mp4"
+        },
+        {
+          "id": "vsong-jai-lava-kusa-2017-dochestha",
+          "title": "Dochestha",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Jai%20Lava%20Kusa/Dochestha.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Jai%20Lava%20Kusa/Dochestha.mp3"
+        },
+        {
+          "id": "vsong-jai-lava-kusa-2017-neekallalona",
+          "title": "Nee Kallalona",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Jai%20Lava%20Kusa/Nee%20Kallalona.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Jai%20Lava%20Kusa/Nee%20Kallalona.mp3"
+        },
+        {
+          "id": "vsong-jai-lava-kusa-2017-ravana",
+          "title": "Ravana",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Jai%20Lava%20Kusa/Ravana.mp4"
+        },
+        {
+          "id": "vsong-jai-lava-kusa-2017-swingzara",
+          "title": "Swing Zara",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Jai%20Lava%20Kusa/Swing%20Zara.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Jai%20Lava%20Kusa/Swing%20Zara.mp3"
+        },
+        {
+          "id": "vsong-jai-lava-kusa-2017-tringtring",
+          "title": "Tring Tring",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Jai%20Lava%20Kusa/Tring%20Tring.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Jai%20Lava%20Kusa/Tring%20Tring.mp3"
+        },
+        {
+          "id": "audio-jai-lava-kusa-2017-andamainalokam-6",
+          "title": "Andamaina Lokam",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Jai%20Lava%20Kusa/Andamaina%20Lokam.mp3"
+        },
+        {
+          "id": "audio-jai-lava-kusa-2017-raavana-7",
+          "title": "Raavana",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Devi Sri Prasad",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Jai%20Lava%20Kusa/Raavana.mp3"
+        }
+      ]
+    },
+    {
+      "id": "aravinda-sametha-2018",
+      "title": "Aravinda Sametha Veera Raghava",
+      "releaseYear": 2018,
+      "releaseDate": "October 11, 2018",
+      "director": "Trivikram Srinivas",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Action",
+        "Drama",
+        "Blockbusters",
+        "Recent Movies"
+      ],
+      "language": "Telugu",
+      "roleType": "Lead Actor",
+      "characterName": "Veera Raghava Reddy",
+      "description": "A restrained, deeply resonant exploration of generational faction violence in Rayalaseema. Following a devastating loss, Veera Raghava chooses dialogue and peace over bloodshed.",
+      "cast": [
+        "Jr. NTR",
+        "Pooja Hegde",
+        "Jagapathi Babu",
+        "Naveen Chandra",
+        "Sunil"
+      ],
+      "musicDirector": "S. S. Thaman",
+      "productionCompany": "Haarika & Haasine Creations",
+      "status": "Released",
+      "boxOffice": "Verified Blockbuster (2018)",
+      "posterUrl": "/assets/posters/aravinda-sametha.jpg",
+      "posterTheme": "crimson",
+      "highlights": [
+        "Critically lauded opening action sequence and emotional restraint"
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=dNMe5oRfsCE",
+      "trailerType": "Official Trailer",
+      "trailerLabel": "Aravindha Sametha Official Theatrical Trailer",
+      "songs": [
+        {
+          "id": "song-asvr-anaganaganaga",
+          "title": "Anaganaganaga",
+          "singer": "Armaan Malik",
+          "musicDirector": "S. S. Thaman",
+          "type": "Lyrical Video",
+          "youtubeUrl": "https://www.youtube.com/watch?v=0LsxkQ28UkI",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Aravinda%20Sametha/Anaganaganaga.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Anaganaganaga.mp3"
+        },
+        {
+          "id": "song-asvr-peniviti",
+          "title": "Peniviti",
+          "singer": "Kaala Bhairava",
+          "musicDirector": "S. S. Thaman",
+          "type": "Lyrical Video",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2W8iDrcbMWE",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Aravinda%20Sametha/peniviti.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Peniviti.mp3"
+        },
+        {
+          "id": "vsong-aravinda-sametha-2018-reddyikkadasoodu",
+          "title": "Reddy Ikkada Soodu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Aravinda%20Sametha/Reddy%20Ikkada%20Soodu.webm",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Reddy%20Ikkada%20Soodu.mp3"
+        },
+        {
+          "id": "vsong-aravinda-sametha-2018-yedapoinado",
+          "title": "Yeda Poinado",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Aravinda%20Sametha/Yeda%20Poinado.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Yeda%20Poinado.mp3"
+        },
+        {
+          "id": "vsong-aravinda-sametha-2018-reddammathalli",
+          "title": "reddamma thalli",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Aravinda%20Sametha/reddamma%20thalli.mp4"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-balamainavaadupakkanaunt-5",
+          "title": "Balamainavaadu Pakkana Unte",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Balamainavaadu%20Pakkana%20Unte.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-bathikochinabasireddy-6",
+          "title": "Bathikochina Basi Reddy",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Bathikochina%20Basi%20Reddy.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-chavugannagonthuvunte-7",
+          "title": "Chavuganna Gonthu Vunte",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Chavuganna%20Gonthu%20Vunte.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-errapaddathadikalerupart-8",
+          "title": "Erra Padda Thadika Leru Part 2",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Erra%20Padda%20Thadika%20Leru%20Part%202.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-errapaddathadikaleru-9",
+          "title": "Erra Padda Thadika Leru",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Erra%20Padda%20Thadika%20Leru.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-homecoming-10",
+          "title": "Home Coming",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Home%20Coming.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-ishtamlenimaarpu-11",
+          "title": "Ishtam Leni Maarpu",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Ishtam%20Leni%20Maarpu.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-jejimaata-12",
+          "title": "Jeji Maata",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Jeji%20Maata.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-kantapaddava-13",
+          "title": "Kantapaddava",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Kantapaddava.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-mondikatthi-14",
+          "title": "Mondi Katthi",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Mondi%20Katthi.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-peacemeeting-15",
+          "title": "Peace Meeting",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Peace%20Meeting.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-pomodoro-16",
+          "title": "Pomodoro",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Pomodoro.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-reddammathallifilmversio-17",
+          "title": "Reddamma Thalli (Film Version)",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Reddamma%20Thalli%20(Film%20Version).mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-rs-18",
+          "title": "Rs.5 Faction",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Rs.5%20Faction.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-torchbearer-19",
+          "title": "Torch Bearer",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Torch%20Bearer.mp3"
+        },
+        {
+          "id": "audio-aravinda-sametha-2018-walkintopeace-20",
+          "title": "Walk Into Peace",
+          "singer": "Official Soundtrack",
+          "musicDirector": "S. S. Thaman",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Aravinda%20Sametha/Walk%20Into%20Peace.mp3"
+        }
+      ],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Aravindha%20Sametha%20(2018).mp4"
+    },
+    {
+      "id": "rrr-2022",
+      "title": "RRR",
+      "releaseYear": 2022,
+      "releaseDate": "March 25, 2022",
+      "director": "S. S. Rajamouli",
+      "genres": [
+        "Period Epic",
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Action",
+        "Drama",
+        "Blockbusters",
+        "Recent Movies"
+      ],
+      "language": "Telugu (Pan-India)",
+      "roleType": "Lead Actor",
+      "characterName": "Komaram Bheem",
+      "description": "A global cinematic phenomenon reimagining the lives of Indian revolutionaries. Jr. NTR earned international acclaim for his soulful, volcanic portrayal of Gond protector Komaram Bheem.",
+      "cast": [
+        "Jr. NTR",
+        "Ram Charan",
+        "Alia Bhatt",
+        "Ajay Devgn",
+        "Olivia Morris",
+        "Ray Stevenson"
+      ],
+      "musicDirector": "M. M. Keeravani",
+      "productionCompany": "DVV Entertainment",
+      "status": "Released",
+      "boxOffice": "₹1,200+ Crore Worldwide Gross (Global Phenomenon)",
+      "posterUrl": "/assets/posters/rrr.jpg",
+      "posterTheme": "crimson",
+      "highlights": [
+        "Won Filmfare & SIIMA Best Actor Awards (2023)",
+        "Nominated at Critics’ Choice Super Awards for Best Actor in an Action Movie",
+        "Film’s \"Naatu Naatu\" won the Academy Award (Oscar) & Golden Globe for Best Original Song"
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=Gg7_9Xd06rk",
+      "trailerType": "Official Trailer",
+      "trailerLabel": "RRR Official Telugu Theatrical Trailer",
+      "promoTrailerUrl": "https://www.youtube.com/watch?v=2_BkCz3OnlY",
+      "promoTrailerLabel": "Bheem For Ramaraju — Promotional Intro",
+      "songs": [
+        {
+          "id": "song-rrr-naatu",
+          "title": "Naatu Naatu",
+          "singer": "Rahul Sipligunj, Kaala Bhairava",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Lyrical Video",
+          "youtubeUrl": "https://www.youtube.com/watch?v=pBVtSwb5G7M",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/Naatu%20Naatu.mp3"
+        },
+        {
+          "id": "song-rrr-bheemudo",
+          "title": "Komaram Bheemudo",
+          "singer": "Kaala Bhairava",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=wg_JQTYZ-dY"
+        },
+        {
+          "id": "song-rrr-dosti",
+          "title": "Dosti",
+          "singer": "Hemachandra, Amit Trivedi",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=8zxRrPWLBy8",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/Dosti.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-ettharajenda-3",
+          "title": "Etthara Jenda",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/Etthara%20Jenda.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-janani-4",
+          "title": "Janani",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/Janani.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-kommauyyala-5",
+          "title": "Komma Uyyala",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/Komma%20Uyyala.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-komurambheemudo-6",
+          "title": "Komuram Bheemudo",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/Komuram%20Bheemudo.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-arrestthatb-7",
+          "title": "Arrest That B (RRR OST Volume 1)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%201/Arrest%20That%20B.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-newattire-8",
+          "title": "New Attire (RRR OST Volume 1)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%201/New%20Attire.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-pleaseforgiveme-9",
+          "title": "Please Forgive Me (RRR OST Volume 1)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%201/Please%20Forgive%20Me.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-spiritofrrr-10",
+          "title": "Spirit Of Rrr (RRR OST Volume 1)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%201/Spirit%20Of%20Rrr.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-thefire-11",
+          "title": "The Fire (RRR OST Volume 1)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%201/The%20Fire.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-thestory-12",
+          "title": "The Story (RRR OST Volume 1)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%201/The%20Story.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-thewater-13",
+          "title": "The Water (RRR OST Volume 1)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%201/The%20Water.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-tigerchase-14",
+          "title": "Tiger Chase (RRR OST Volume 1)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%201/Tiger%20Chase.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-affinitywithjenny-15",
+          "title": "Affinity With Jenny (RRR OST Volume 2)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%202/Affinity%20With%20Jenny.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-aninviteagift-16",
+          "title": "An Invite  A Gift (RRR OST Volume 2)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%202/An%20Invite%20%20A%20Gift.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-jennyisakindsoul-17",
+          "title": "Jenny Is A Kind Soul (RRR OST Volume 2)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%202/Jenny%20Is%20A%20Kind%20Soul.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-lachuescapes-18",
+          "title": "Lachu Escapes (RRR OST Volume 2)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%202/Lachu%20Escapes.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-lachuiscaught-19",
+          "title": "Lachu Is Caught (RRR OST Volume 2)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%202/Lachu%20Is%20Caught.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-mallisexistanceisevident-20",
+          "title": "Malli s Existance Is Evident (RRR OST Volume 2)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%202/Malli%20s%20Existance%20Is%20Evident.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-promise-21",
+          "title": "Promise (RRR OST Volume 2)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%202/Promise.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-rewardannouncedhuntbegan-22",
+          "title": "Reward Announced  Hunt Began (RRR OST Volume 2)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%202/Reward%20Announced%20%20Hunt%20Began.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-scottspalace-23",
+          "title": "Scott s Palace (RRR OST Volume 2)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%202/Scott%20s%20Palace.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-seetha-24",
+          "title": "Seetha (RRR OST Volume 2)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%202/Seetha.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-trainaccident-25",
+          "title": "Train Accident (RRR OST Volume 2)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%202/Train%20Accident.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-makingharderdecisions-26",
+          "title": "Making Harder Decisions (RRR OST Volume 3)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%203/Making%20Harder%20Decisions.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-snakebite-27",
+          "title": "Snake Bite (RRR OST Volume 3)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%203/Snake%20Bite.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-sos-28",
+          "title": "Sos (RRR OST Volume 3)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%203/Sos.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-trueidedntityrevealed-29",
+          "title": "True Idedntity Revealed (RRR OST Volume 3)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%203/True%20Idedntity%20Revealed.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-bheemthetsunami-30",
+          "title": "Bheem- The Tsunami (RRR OST Volume 4)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%204/Bheem-%20The%20Tsunami.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-fireandwater-31",
+          "title": "Fire And Water (RRR OST Volume 4)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%204/Fire%20And%20Water.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-tearsbloodandbreach-32",
+          "title": "Tears Blood And Breach (RRR OST Volume 4)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%204/Tears%20Blood%20And%20Breach.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-unfortunatefight-33",
+          "title": "Unfortunate Fight (RRR OST Volume 4)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%204/Unfortunate%20Fight.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-guilt-34",
+          "title": "Guilt (RRR OST Volume 5)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%205/Guilt.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-loadaimshootchild-35",
+          "title": "Load Aim Shoot (Child) (RRR OST Volume 5)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%205/Load%20Aim%20Shoot%20(Child).mp3"
+        },
+        {
+          "id": "audio-rrr-2022-misunderstood-36",
+          "title": "Misunderstood (RRR OST Volume 5)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%205/Misunderstood.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-nevergivingup-37",
+          "title": "Never Giving Up (RRR OST Volume 5)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%205/Never%20Giving%20Up.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-prodigiousprecisio-38",
+          "title": "Prodigious Precisio (RRR OST Volume 5)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%205/Prodigious%20Precisio.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-smallpox-39",
+          "title": "Smallpox (RRR OST Volume 5)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%205/Smallpox.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-closerthanever-40",
+          "title": "Closer Than Ever (RRR OST Volume 6)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%206/Closer%20Than%20Ever.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-loadaimshootclimax-41",
+          "title": "Load Aim Shoot (Climax) (RRR OST Volume 6)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%206/Load%20Aim%20Shoot%20(Climax).mp3"
+        },
+        {
+          "id": "audio-rrr-2022-raamambheemam-42",
+          "title": "Raamam Bheemam (RRR OST Volume 6)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%206/Raamam%20Bheemam.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-ramthevolcano-43",
+          "title": "Ram- The Volcano (RRR OST Volume 6)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%206/Ram-%20The%20Volcano.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-togetherwerock-44",
+          "title": "Together We Rock (RRR OST Volume 6)",
+          "singer": "Original Background Score",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Original Score",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/RRR%20OST%20Volume%206/Together%20We%20Rock.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-raamamraaghavam-45",
+          "title": "Raamam Raaghavam",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/Raamam%20Raaghavam.mp3"
+        },
+        {
+          "id": "audio-rrr-2022-roarofrrr-46",
+          "title": "Roar Of RRR",
+          "singer": "Official Soundtrack",
+          "musicDirector": "M. M. Keeravani",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/RRR/Roar%20Of%20RRR.mp3"
+        }
+      ],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Rrr%20(2022).mp4"
+    },
+    {
+      "id": "devara-part-1-2024",
+      "title": "Devara: Part 1",
+      "releaseYear": 2024,
+      "releaseDate": "September 27, 2024",
+      "director": "Koratala Siva",
+      "genres": [
+        "Action",
+        "Period Epic",
+        "Drama"
+      ],
+      "categories": [
+        "Action",
+        "Drama",
+        "Blockbusters",
+        "Recent Movies"
+      ],
+      "language": "Telugu (Pan-India)",
+      "roleType": "Lead Actor",
+      "characterName": "Devara & Vara (Dual Role)",
+      "description": "Set across the treacherous Red Sea coastal villages of Ratnagiri, Jr. NTR portrays the feared protector Devara and his seemingly timid son Vara in an epic maritime saga.",
+      "cast": [
+        "Jr. NTR",
+        "Janhvi Kapoor",
+        "Saif Ali Khan",
+        "Prakash Raj",
+        "Srikanth"
+      ],
+      "musicDirector": "Anirudh Ravichander",
+      "productionCompany": "Yuvasudha Arts / N. T. R. Arts",
+      "status": "Released",
+      "boxOffice": "Verified Pan-India Blockbuster (2024)",
+      "posterUrl": "/assets/posters/devara-part-1.jpg",
+      "posterTheme": "coastal",
+      "highlights": [
+        "Dual role as Devara and Vara",
+        "High-octane maritime action and Anirudh Ravichander’s chart-topping score"
+      ],
+      "songs": [
+        {
+          "id": "song-devara-fear",
+          "title": "Fear Song",
+          "singer": "Anirudh Ravichander",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Lyrical Video",
+          "youtubeUrl": "https://www.youtube.com/watch?v=D6MOuX980gc",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Devara/Fear%20Song.mp4"
+        },
+        {
+          "id": "song-devara-chuttamalle",
+          "title": "Chuttamalle",
+          "singer": "Shilpa Rao",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7oQLLc1ZT3I"
+        },
+        {
+          "id": "song-devara-daavudi",
+          "title": "Daavudi",
+          "singer": "Nakash Aziz, Akasa",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=22IEnKGVuUY"
+        },
+        {
+          "id": "song-devara-ayudha",
+          "title": "Ayudha Pooja",
+          "singer": "Kaala Bhairava",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Video Song",
+          "youtubeUrl": "https://www.youtube.com/watch?v=iST7U0l4BJE",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Devara/Ayudha%20Pooja.mp4"
+        },
+        {
+          "id": "vsong-devara-part-1-2024-chuttamale",
+          "title": "Chuttamale",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Devara/Chuttamale.mp4"
+        },
+        {
+          "id": "vsong-devara-part-1-2024-davudi",
+          "title": "Davudi",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Devara/Davudi.mp4"
+        },
+        {
+          "id": "vsong-devara-part-1-2024-redsea",
+          "title": "Red Sea",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Video Song",
+          "videoUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/VideoCuts/Video%20Songs/Devara/Red%20Sea.mp4",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Red%20Sea.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-ayudhapoojatheme-7",
+          "title": "Ayudha Pooja Theme",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Ayudha%20Pooja%20Theme.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-bhairatheme-8",
+          "title": "Bhaira Theme",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Bhaira%20Theme.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-cophunt-9",
+          "title": "Cop Hunt",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Cop%20Hunt.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-devaraarrives-10",
+          "title": "Devara Arrives",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Devara%20Arrives.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-devaraentersthering-11",
+          "title": "Devara Enters The Ring",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Devara%20Enters%20The%20Ring.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-familymatters-12",
+          "title": "Family Matters",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Family%20Matters.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-feartheme-13",
+          "title": "Fear Theme",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Fear%20Theme.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-intervalfight-14",
+          "title": "Interval Fight",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Interval%20Fight.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-legendofdevara-15",
+          "title": "Legend Of Devara",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Legend%20Of%20Devara.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-manofmasses-16",
+          "title": "Man Of Masses",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Man%20Of%20Masses.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-thandavamfeels-17",
+          "title": "Thandavam Feels",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Thandavam%20Feels.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-thangamtheme-18",
+          "title": "Thangam Theme",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Thangam%20Theme.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-therobbery-19",
+          "title": "The Robbery",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/The%20Robbery%20.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-therobbery2-20",
+          "title": "The Robbery 2",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/The%20Robbery%202.mp3"
+        },
+        {
+          "id": "audio-devara-part-1-2024-varaarrives-21",
+          "title": "Vara Arrives",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Anirudh Ravichander",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/Devara/Vara%20Arrives.mp3"
+        }
+      ],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/Devarapart1%20(2024).mp4"
+    },
+    {
+      "id": "war-2-2025",
+      "title": "War 2",
+      "releaseYear": 2025,
+      "releaseDate": "August 14, 2025",
+      "director": "Ayan Mukerji",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "categories": [
+        "Action",
+        "Recent Movies"
+      ],
+      "language": "Hindi / Telugu / Tamil",
+      "roleType": "Lead Actor",
+      "characterName": "Vikram",
+      "description": "Jr. NTR’s high-profile Hindi cinema debut inside the YRF Spy Universe, squaring off alongside Hrithik Roshan in a high-stakes international espionage thriller.",
+      "cast": [
+        "Hrithik Roshan",
+        "Jr. NTR",
+        "Kiara Advani"
+      ],
+      "musicDirector": "Pritam (Songs) / Sanchit & Ankit Balhara (Score)",
+      "productionCompany": "Yash Raj Films",
+      "status": "Released",
+      "posterUrl": "/assets/posters/war-2.jpg",
+      "posterTheme": "gold",
+      "highlights": [
+        "Marked Jr. NTR’s Bollywood & YRF Spy Universe debut"
+      ],
+      "streamUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Movies/War%202%20(2025).mp4",
+      "songs": [
+        {
+          "id": "audio-war-2-2025-shaitan-0",
+          "title": "Shaitan",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Pritam (Songs) / Sanchit & Ankit Balhara (Score)",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/War%202/Shaitan.mp3"
+        },
+        {
+          "id": "audio-war-2-2025-janaabeaali-1",
+          "title": "Janaab-e-Aali",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Pritam (Songs) / Sanchit & Ankit Balhara (Score)",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/War%202/%EF%BB%BFJanaab-e-Aali%20.mp3"
+        },
+        {
+          "id": "audio-war-2-2025-salamanali-2",
+          "title": "Salam Anali",
+          "singer": "Official Soundtrack",
+          "musicDirector": "Pritam (Songs) / Sanchit & Ankit Balhara (Score)",
+          "type": "Audio Song",
+          "audioUrl": "https://pub-4b8805119f7f49ae848fa1aaa57dd6d0.r2.dev/Audio/War%202/%EF%BB%BFSalam%20Anali%20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ntr-neel-upcoming",
+      "title": "Dragon (NTRNeel)",
+      "releaseYear": 2027,
+      "releaseDate": "Upcoming (Officially Announced)",
+      "director": "Prashanth Neel",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "Action",
+        "Recent Movies"
+      ],
+      "language": "Telugu (Pan-India)",
+      "roleType": "Lead Actor",
+      "description": "A monumental Pan-India collaboration uniting Jr. NTR with KGF and Salaar filmmaker Prashanth Neel, mounted on a grand theatrical scale.",
+      "cast": [
+        "Jr. NTR"
+      ],
+      "musicDirector": "Ravi Basrur",
+      "productionCompany": "Mythri Movie Makers / N. T. R. Arts",
+      "status": "Upcoming",
+      "posterUrl": "/assets/aistudio/image_990df911.png",
+      "posterTheme": "crimson",
+      "highlights": [
+        "First collaboration between Jr. NTR and Prashanth Neel"
+      ]
+    }
+  ],
+  "biography": {
+    "fullName": "Nandamuri Taraka Rama Rao Jr.",
+    "popularNames": "Jr. NTR, Tarak, Young Tiger",
+    "dateOfBirth": "May 20, 1983",
+    "birthplace": "Hyderabad, Andhra Pradesh (now Telangana), India",
+    "familyBackground": "Grandson of legendary Telugu actor, filmmaker, and three-time Chief Minister of Andhra Pradesh N. T. Rama Rao Sr., and son of actor-politician Nandamuri Harikrishna and Shalini Bhaskar Rao.",
+    "education": "Completed schooling at Vidyaranya High School, Hyderabad, and intermediate education at St. Mary’s College, Hyderabad. Trained extensively as a classical Kuchipudi dancer.",
+    "actingDebut": "First appeared as a child artist in Brahmarshi Viswamitra (1991) and starred as Lord Rama in the National Film Award-winning Ramayanam (1997). Made his adult lead debut with Ninnu Choodalani (2001).",
+    "earlyCareer": "At age 18, Jr. NTR delivered a breakthrough hit with S. S. Rajamouli’s Student No: 1 (2001), quickly followed by the faction-action blockbuster Aadi (2002) and the industry record-setter Simhadri (2003), earning the title \"Young Tiger\".",
+    "careerGrowth": "Across the late 2000s and early 2010s, he demonstrated remarkable versatility across socio-fantasy (Yamadonga), comedy-action (Adhurs, Baadshah), intense emotional drama (Rakhi), and family entertainers (Brindavanam).",
+    "majorPerformances": "Beginning with Puri Jagannadh’s Temper (2015), Jr. NTR entered a landmark creative renaissance—delivering nuanced, acclaimed performances in Nannaku Prematho (2016), Janatha Garage (2016), the triple-role Jai Lava Kusa (2017), and Trivikram’s Aravinda Sametha Veera Raghava (2018).",
+    "panIndiaRecognition": "With S. S. Rajamouli’s RRR (2022) and Koratala Siva’s Devara: Part 1 (2024), followed by his Hindi cinema debut in War 2 (2025), Jr. NTR established himself among India’s foremost Pan-India stars.",
+    "internationalRecognition": "His visceral portrayal of Komaram Bheem in RRR drew standing ovations from Los Angeles to Tokyo, earning a Critics’ Choice Super Award nomination and global praise for both his dramatic depth and signature dance athleticism in Oscar-winning \"Naatu Naatu\".",
+    "timeline": [
+      {
+        "id": "tl-1",
+        "year": "1983",
+        "title": "Birth in Hyderabad",
+        "era": "Origins",
+        "description": "Born on May 20, 1983, in Hyderabad into the storied Nandamuri cinematic dynasty."
+      },
+      {
+        "id": "tl-2",
+        "year": "1991–1997",
+        "title": "Child Artist & National Award Milestone",
+        "era": "Early Stage",
+        "description": "Debuted in Brahmarshi Viswamitra (1991) and portrayed Lord Rama in Gunasekhar’s Ramayanam (1997), which won the National Film Award for Best Children’s Film."
+      },
+      {
+        "id": "tl-3",
+        "year": "2001–2003",
+        "title": "Rise of the Young Tiger",
+        "era": "Breakthrough",
+        "description": "Led Student No: 1 (2001), Aadi (2002, Nandi Special Jury Award), and Simhadri (2003) before turning 21, becoming one of Telugu cinema’s biggest box-office draws."
+      },
+      {
+        "id": "tl-4",
+        "year": "2006–2010",
+        "title": "Versatility Across Genres",
+        "era": "Evolution",
+        "description": "Earned his first Filmfare Best Actor trophy for Yamadonga (2007), drew acclaim for Rakhi (2006), and showcased comic brilliance in Adhurs (2010) and Brindavanam (2010)."
+      },
+      {
+        "id": "tl-5",
+        "year": "2015–2018",
+        "title": "The Golden Acting Streak",
+        "era": "Renaissance",
+        "description": "Delivered six consecutive successes—Temper, Nannaku Prematho, Janatha Garage, Jai Lava Kusa, and Aravinda Sametha—sweeping Filmfare, Nandi, and SIIMA Best Actor honors."
+      },
+      {
+        "id": "tl-6",
+        "year": "2022–2024",
+        "title": "Global Phenomenon: RRR & Devara",
+        "era": "Pan-India & Global",
+        "description": "Conquered global cinema as Komaram Bheem in RRR (₹1,200+ Cr worldwide, Oscar-winning \"Naatu Naatu\") and headlined Devara: Part 1 (2024)."
+      },
+      {
+        "id": "tl-7",
+        "year": "2025–Present",
+        "title": "New Horizons: War 2 & Dragon",
+        "era": "Next Chapter",
+        "description": "Expanded into Hindi cinema with YRF’s War 2 (2025) while gearing up for Prashanth Neel’s Dragon and Devara: Part 2."
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "aw-1",
+      "awardName": "Nandi Awards",
+      "body": "Nandi",
+      "year": 2002,
+      "movie": "Aadi",
+      "category": "Special Jury Award",
+      "result": "Winner"
+    },
+    {
+      "id": "aw-2",
+      "awardName": "CineMAA Awards",
+      "body": "CineMAA",
+      "year": 2002,
+      "movie": "Student No: 1",
+      "category": "Best Male Debut",
+      "result": "Winner"
+    },
+    {
+      "id": "aw-3",
+      "awardName": "CineMAA Awards",
+      "body": "CineMAA",
+      "year": 2004,
+      "movie": "Simhadri",
+      "category": "Best Actor (Jury)",
+      "result": "Winner"
+    },
+    {
+      "id": "aw-4",
+      "awardName": "Filmfare Awards South",
+      "body": "Filmfare",
+      "year": 2008,
+      "movie": "Yamadonga",
+      "category": "Best Actor – Telugu",
+      "result": "Winner"
+    },
+    {
+      "id": "aw-5",
+      "awardName": "CineMAA Awards",
+      "body": "CineMAA",
+      "year": 2008,
+      "movie": "Yamadonga",
+      "category": "Best Actor – Male",
+      "result": "Winner"
+    },
+    {
+      "id": "aw-6",
+      "awardName": "Filmfare Awards South",
+      "body": "Filmfare",
+      "year": 2017,
+      "movie": "Nannaku Prematho",
+      "category": "Best Actor – Telugu",
+      "result": "Winner"
+    },
+    {
+      "id": "aw-7",
+      "awardName": "Nandi Awards",
+      "body": "Nandi",
+      "year": 2017,
+      "movie": "Nannaku Prematho / Janatha Garage",
+      "category": "Best Actor (2016 Honoree)",
+      "result": "Winner"
+    },
+    {
+      "id": "aw-8",
+      "awardName": "SIIMA Awards",
+      "body": "SIIMA",
+      "year": 2017,
+      "movie": "Janatha Garage",
+      "category": "Best Actor – Telugu",
+      "result": "Winner"
+    },
+    {
+      "id": "aw-9",
+      "awardName": "IIFA Utsavam",
+      "body": "IIFA Utsavam",
+      "year": 2017,
+      "movie": "Janatha Garage",
+      "category": "Performance in a Leading Role – Male (Telugu)",
+      "result": "Winner"
+    },
+    {
+      "id": "aw-10",
+      "awardName": "Critics’ Choice Super Awards",
+      "body": "International & National",
+      "year": 2023,
+      "movie": "RRR",
+      "category": "Best Actor in an Action Movie",
+      "result": "Nominated"
+    },
+    {
+      "id": "aw-11",
+      "awardName": "SIIMA Awards",
+      "body": "SIIMA",
+      "year": 2023,
+      "movie": "RRR",
+      "category": "Best Actor in a Leading Role – Telugu",
+      "result": "Winner"
+    },
+    {
+      "id": "aw-12",
+      "awardName": "Filmfare Awards South",
+      "body": "Filmfare",
+      "year": 2024,
+      "movie": "RRR",
+      "category": "Best Actor – Telugu (Shared with Ram Charan)",
+      "result": "Winner"
+    },
+    {
+      "id": "aw-13",
+      "awardName": "National Film Awards (Ensemble Feature)",
+      "body": "International & National",
+      "year": 1998,
+      "movie": "Ramayanam (Bala Ramayanam)",
+      "category": "Best Children’s Film (Lead Child Role as Lord Rama)",
+      "result": "Winner"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "up-dragon",
+      "title": "Dragon (NTRNeel)",
+      "expectedYear": "2027",
+      "director": "Prashanth Neel",
+      "musicDirector": "Ravi Basrur",
+      "productionCompany": "Mythri Movie Makers / N. T. R. Arts",
+      "language": "Telugu / Pan-India",
+      "status": "In Production / Officially Announced",
+      "synopsis": "A high-scale Pan-India theatrical action drama uniting Jr. NTR with director Prashanth Neel and composer Ravi Basrur.",
+      "backdropUrl": "/assets/aistudio/image_990df911.png"
+    },
+    {
+      "id": "up-devara-2",
+      "title": "Devara: Part 2",
+      "expectedYear": "TBA",
+      "director": "Koratala Siva",
+      "musicDirector": "Anirudh Ravichander",
+      "productionCompany": "Yuvasudha Arts / N. T. R. Arts",
+      "language": "Telugu / Pan-India",
+      "status": "Officially Announced Sequel",
+      "synopsis": "The concluding chapter of the Red Sea coastal saga continuing the story of Devara and Vara.",
+      "backdropUrl": "/src/assets/images/era_coastal_epic_1796961667249.jpg"
+    }
+  ]
+}
